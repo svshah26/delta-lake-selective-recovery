@@ -1,0 +1,240 @@
+{
+  "timestamp_utc": "2027-01-01T01:51:14.040739+00:00",
+  "experiment": "phase1_7_real_partial_failure",
+  "result": "PASS",
+  "spark_version": "4.1.1",
+  "database": "phase16_c085017e1a79",
+  "root_version": 1,
+  "checks": {
+    "partial_failure_reported": true,
+    "root_successfully_restored": true,
+    "independent_transaction_preserved": true,
+    "order_successfully_recomputed": true,
+    "incorrect_payment_result_detected": true,
+    "only_validated_actions_completed": true,
+    "summary_data_unchanged": true,
+    "summary_received_no_commit": true,
+    "partial_mutations_confirmed": true,
+    "independent_downstream_records_preserved": true
+  },
+  "before": {
+    "members": [
+      [
+        "M001",
+        "ACTIVE",
+        "VIP"
+      ],
+      [
+        "M002",
+        "SUSPENDED",
+        "BASIC"
+      ]
+    ],
+    "orders": [
+      [
+        "O001",
+        "M001",
+        "READY"
+      ],
+      [
+        "O002",
+        "M002",
+        "BLOCKED"
+      ]
+    ],
+    "payments": [
+      [
+        "P001",
+        "O001",
+        "CLEARED"
+      ],
+      [
+        "P002",
+        "O002",
+        "HOLD"
+      ]
+    ],
+    "summary": [
+      [
+        "S001",
+        "M001",
+        "GOOD"
+      ],
+      [
+        "S002",
+        "M002",
+        "ATTENTION"
+      ]
+    ]
+  },
+  "after": {
+    "members": [
+      [
+        "M001",
+        "ACTIVE",
+        "VIP"
+      ],
+      [
+        "M002",
+        "ACTIVE",
+        "PREMIUM"
+      ]
+    ],
+    "orders": [
+      [
+        "O001",
+        "M001",
+        "READY"
+      ],
+      [
+        "O002",
+        "M002",
+        "READY"
+      ]
+    ],
+    "payments": [
+      [
+        "P001",
+        "O001",
+        "CLEARED"
+      ],
+      [
+        "P002",
+        "O002",
+        "INVALID"
+      ]
+    ],
+    "summary": [
+      [
+        "S001",
+        "M001",
+        "GOOD"
+      ],
+      [
+        "S002",
+        "M002",
+        "ATTENTION"
+      ]
+    ]
+  },
+  "versions_before": {
+    "members": 2,
+    "orders": 1,
+    "payments": 1,
+    "summary": 1
+  },
+  "versions_after": {
+    "members": 3,
+    "orders": 2,
+    "payments": 2,
+    "summary": 1
+  },
+  "execution_result": {
+    "run_id": "e5d88aed-3c0f-4c7d-afcb-b8e9c338b4b1",
+    "database": "phase16_c085017e1a79",
+    "root_event_id": "ROOT_001",
+    "root_table": "members",
+    "root_version": 1,
+    "dry_run": false,
+    "actions": [
+      {
+        "event_id": "ROOT_001",
+        "table_name": "members",
+        "decision": "EXCLUDE",
+        "rule_id": "faulty_member_update",
+        "executable": true,
+        "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+        "read_set": [
+          "members:M002"
+        ],
+        "write_set": [
+          "members:M002"
+        ]
+      },
+      {
+        "event_id": "DEP_001",
+        "table_name": "orders",
+        "decision": "RECOMPUTE",
+        "rule_id": "order_rule",
+        "executable": true,
+        "reason": "Causal descendant; trusted rule 'order_rule' is available.",
+        "read_set": [
+          "members:M002"
+        ],
+        "write_set": [
+          "orders:O002"
+        ]
+      },
+      {
+        "event_id": "DEP_002",
+        "table_name": "payments",
+        "decision": "RECOMPUTE",
+        "rule_id": "payment_rule",
+        "executable": true,
+        "reason": "Causal descendant; trusted rule 'payment_rule' is available.",
+        "read_set": [
+          "orders:O002"
+        ],
+        "write_set": [
+          "payments:P002"
+        ]
+      },
+      {
+        "event_id": "DEP_003",
+        "table_name": "summary",
+        "decision": "RECOMPUTE",
+        "rule_id": "summary_rule",
+        "executable": true,
+        "reason": "Causal descendant; trusted rule 'summary_rule' is available.",
+        "read_set": [
+          "members:M002",
+          "payments:P002"
+        ],
+        "write_set": [
+          "summary:S002"
+        ]
+      }
+    ],
+    "execution_ready": true,
+    "approved": true,
+    "abstain_reasons": [],
+    "deployment_capabilities": {
+      "spark_version": "4.1.1",
+      "master": "local[4]",
+      "catalog_implementation": "in-memory",
+      "declared_profile": {
+        "writer_isolation": "isolated_synthetic",
+        "atomic_multi_table": "not_verified"
+      },
+      "execution_mode": "sequential_validated_commits",
+      "atomic_multi_table_execution": false,
+      "writer_isolation_verified_by_framework": false
+    },
+    "initial_versions": {
+      "members": 2,
+      "orders": 1,
+      "payments": 1,
+      "summary": 1
+    },
+    "status": "PARTIAL_OR_UNKNOWN",
+    "executed_events": [
+      "ROOT_001",
+      "DEP_001"
+    ],
+    "preserved_events": [],
+    "validation_failures": [
+      {
+        "event_id": "DEP_002",
+        "rule_id": "payment_rule",
+        "type": "VALIDATION_FAILED"
+      }
+    ],
+    "error": "Downstream validation failed: DEP_002",
+    "timings_seconds": {
+      "ROOT_001": 6.273398842000461,
+      "DEP_001": 4.102603111001372,
+      "total": 13.972286380998412
+    },
+    "report_path": "experiment_outputs/causal_recovery_20261231_205221_e5d88aed.txt"
+  }
+}

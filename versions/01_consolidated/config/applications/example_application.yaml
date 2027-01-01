@@ -1,0 +1,13 @@
+application: example_application
+candidate_window_minutes: 15
+max_changed_rows: 10000
+
+databases:
+  - delta_recovery_research
+
+roots: []
+
+tables:
+  # Add explicit key configuration when a table does not use ROWID.
+  # - table: healthcare_prod.member
+  #   key_columns: [member_id]

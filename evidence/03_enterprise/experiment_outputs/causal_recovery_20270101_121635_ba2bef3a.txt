@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : ba2bef3a-9615-4b3f-8f61-d71e56473c74
+Final Status        : PASS
+Database            : enterprise_83c187959bef
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault_score
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    order_totals         RECOMPUTE    rule=rule_order_totals
+  reason: Causal descendant; trusted rule 'rule_order_totals' is available.
+DEP_2                    payment_totals       RECOMPUTE    rule=rule_payment_totals
+  reason: Causal descendant; trusted rule 'rule_payment_totals' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_1', 'DEP_2', 'DEP_3']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 7.566384641002514, 'DEP_1': 6.7693302760017104, 'DEP_2': 6.726865623000776, 'DEP_3': 6.572404179998557, 'total': 28.546860072005074}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

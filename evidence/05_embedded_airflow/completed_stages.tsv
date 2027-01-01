@@ -1,0 +1,10 @@
+2027-01-01T18:49:16+00:00	unit_tests
+2027-01-01T18:51:34+00:00	install_airflow
+2027-01-01T18:51:36+00:00	download_taxi
+2027-01-01T18:51:56+00:00	reference_airflow_db
+2027-01-01T19:03:52+00:00	reference_dag
+2027-01-01T19:03:52+00:00	reference_verification
+2027-01-01T19:04:10+00:00	parallel_airflow_db
+2027-01-01T19:15:52+00:00	parallel_dag
+2027-01-01T19:15:52+00:00	parallel_verification
+2027-01-01T19:15:53+00:00	final_summary

@@ -1,0 +1,35 @@
+[
+  {
+    "n_per_table": 10000000,
+    "method": "native_restore",
+    "trials": 3,
+    "expected_outcomes": 3,
+    "oracle_matches": 0,
+    "median_seconds": 27.721499570994638,
+    "min_seconds": 26.51078623101057,
+    "max_seconds": 29.975791318007396,
+    "sample_stdev_seconds": 1.7584992808821904
+  },
+  {
+    "n_per_table": 10000000,
+    "method": "full_rebuild",
+    "trials": 3,
+    "expected_outcomes": 3,
+    "oracle_matches": 3,
+    "median_seconds": 15.008486670005368,
+    "min_seconds": 14.318624790001195,
+    "max_seconds": 15.170963390992256,
+    "sample_stdev_seconds": 0.45254634920726483
+  },
+  {
+    "n_per_table": 10000000,
+    "method": "selective",
+    "trials": 3,
+    "expected_outcomes": 3,
+    "oracle_matches": 3,
+    "median_seconds": 40.22968203900382,
+    "min_seconds": 40.04811038199114,
+    "max_seconds": 40.43702748000214,
+    "sample_stdev_seconds": 0.19460083404173084
+  }
+]

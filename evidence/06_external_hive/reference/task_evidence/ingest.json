@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "task": "ingest",
+  "seconds": 31.391413363002357,
+  "data": {
+    "base_records": 100000,
+    "late_records": 1,
+    "source_columns": [
+      "fare_amount",
+      "tip_amount",
+      "pulocationid",
+      "trip_distance",
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "dolocationid"
+    ],
+    "source": "/home/researcher/delta_research_final_validation/data/yellow_tripdata_2024-01.parquet",
+    "catalog_evidence": {
+      "postgresql_metastore_configuration_verified": true,
+      "catalog": "hive",
+      "metastore_backend": "PostgreSQL",
+      "metastore_host": "[redacted-private-ip]",
+      "metastore_database": "[redacted-metastore-database]",
+      "namespace": "delta_research_20270101_200141_303702",
+      "namespace_existed_before_task": false,
+      "warehouse_location": "file:///home/researcher/delta_research_external_deployment/runs/20270101T200141Z_external_303702/reference/warehouse/delta_research_20270101_200141_303702",
+      "spark_version": "4.1.1",
+      "master": "local[4]"
+    }
+  }
+}

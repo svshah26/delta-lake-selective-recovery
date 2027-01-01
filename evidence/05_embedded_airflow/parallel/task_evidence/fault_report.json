@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "fault_report",
+  "seconds": 38.343042209991836,
+  "data": {
+    "table": "report",
+    "version": 1
+  }
+}

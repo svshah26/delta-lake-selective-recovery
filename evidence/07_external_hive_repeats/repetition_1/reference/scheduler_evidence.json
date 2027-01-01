@@ -1,0 +1,134 @@
+{
+  "dag": {
+    "dag_id": "delta_phase5_validation",
+    "run_id": "delta_external_scheduler_validation",
+    "state": "success",
+    "start_date": "2027-01-01 20:50:11.711818",
+    "end_date": "2027-01-01 21:01:54.042852"
+  },
+  "tasks": [
+    {
+      "task_id": "clean_fare_calc",
+      "state": "success",
+      "start_date": "2027-01-01 20:50:52.036719",
+      "end_date": "2027-01-01 20:51:24.736297",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "clean_quality",
+      "state": "success",
+      "start_date": "2027-01-01 20:52:41.100408",
+      "end_date": "2027-01-01 20:53:15.878173",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "clean_reconciliation",
+      "state": "success",
+      "start_date": "2027-01-01 20:52:03.685154",
+      "end_date": "2027-01-01 20:52:37.308035",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "clean_report",
+      "state": "success",
+      "start_date": "2027-01-01 20:53:19.607777",
+      "end_date": "2027-01-01 20:53:53.886344",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "clean_tip_calc",
+      "state": "success",
+      "start_date": "2027-01-01 20:51:28.320848",
+      "end_date": "2027-01-01 20:51:59.874957",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "fault_fare_calc",
+      "state": "success",
+      "start_date": "2027-01-01 20:54:42.575945",
+      "end_date": "2027-01-01 20:55:18.747063",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "fault_quality",
+      "state": "success",
+      "start_date": "2027-01-01 20:56:43.539654",
+      "end_date": "2027-01-01 20:57:21.151745",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "fault_reconciliation",
+      "state": "success",
+      "start_date": "2027-01-01 20:56:02.214454",
+      "end_date": "2027-01-01 20:56:39.670637",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "fault_report",
+      "state": "success",
+      "start_date": "2027-01-01 20:57:25.085994",
+      "end_date": "2027-01-01 20:58:02.316257",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "fault_tip_calc",
+      "state": "success",
+      "start_date": "2027-01-01 20:55:22.332478",
+      "end_date": "2027-01-01 20:55:58.370907",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "ingest",
+      "state": "success",
+      "start_date": "2027-01-01 20:50:14.203012",
+      "end_date": "2027-01-01 20:50:48.305547",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "ingest_late",
+      "state": "success",
+      "start_date": "2027-01-01 20:58:06.149266",
+      "end_date": "2027-01-01 20:58:49.865539",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "inject_fault",
+      "state": "success",
+      "start_date": "2027-01-01 20:53:57.876885",
+      "end_date": "2027-01-01 20:54:38.888073",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "recover",
+      "state": "success",
+      "start_date": "2027-01-01 20:58:53.785082",
+      "end_date": "2027-01-01 21:00:58.160763",
+      "try_number": 1,
+      "hostname": "research-host"
+    },
+    {
+      "task_id": "validate",
+      "state": "success",
+      "start_date": "2027-01-01 21:01:02.414343",
+      "end_date": "2027-01-01 21:01:52.331833",
+      "try_number": 1,
+      "hostname": "research-host"
+    }
+  ],
+  "catalog_checks": 15,
+  "namespace": "delta_research_20270101_204942_317586",
+  "mode": "actual local scheduler with SequentialExecutor; no distributed execution claim"
+}

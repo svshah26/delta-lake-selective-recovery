@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "task": "ingest_late",
+  "seconds": 41.63226088200463,
+  "data": {
+    "late_id": 100000,
+    "versions": {
+      "trips": 4,
+      "fare_calc": 2,
+      "tip_calc": 2,
+      "reconciliation": 2,
+      "quality": 2,
+      "report": 2
+    },
+    "catalog_evidence": {
+      "postgresql_metastore_configuration_verified": true,
+      "catalog": "hive",
+      "metastore_backend": "PostgreSQL",
+      "metastore_host": "[redacted-private-ip]",
+      "metastore_database": "[redacted-metastore-database]",
+      "namespace": "delta_research_20270101_204942_317586",
+      "namespace_existed_before_task": true,
+      "warehouse_location": "file:///home/researcher/delta_research_external_deployment/runs/20270101T204942Z_external_317586/reference/warehouse/delta_research_20270101_204942_317586",
+      "spark_version": "4.1.1",
+      "master": "local[4]"
+    }
+  }
+}

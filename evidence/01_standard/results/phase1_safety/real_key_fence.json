@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2027-01-01T01:53:14.467902+00:00",
+  "experiment": "real_key_fence",
+  "checks": {
+    "unique_current_keys": true,
+    "missing_key_not_present": true,
+    "read_only": true,
+    "duplicate_current_key_rejected": true,
+    "external_version_drift_rejected": true
+  },
+  "result": "PASS",
+  "spark_version": "4.1.1"
+}

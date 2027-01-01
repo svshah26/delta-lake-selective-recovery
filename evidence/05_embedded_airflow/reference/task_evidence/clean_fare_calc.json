@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "clean_fare_calc",
+  "seconds": 40.0249585309939,
+  "data": {
+    "table": "fare_calc",
+    "version": 0
+  }
+}

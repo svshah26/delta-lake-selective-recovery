@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "fault_tip_calc",
+  "seconds": 35.30666902399389,
+  "data": {
+    "table": "tip_calc",
+    "version": 1
+  }
+}

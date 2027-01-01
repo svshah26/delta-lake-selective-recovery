@@ -1,0 +1,42 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 24632cd7-7212-43fc-8637-c7dd8c8e6b95
+Final Status        : PASS
+Database            : taxi_research
+Confirmed Root      : ROOT
+Root Table / Version: trips / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     trips                EXCLUDE      rule=fault_fare
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_fare_calc            fare_calc            RECOMPUTE    rule=rule_fare_calc
+  reason: Causal descendant; trusted rule 'rule_fare_calc' is available.
+DEP_tip_calc             tip_calc             RECOMPUTE    rule=rule_tip_calc
+  reason: Causal descendant; trusted rule 'rule_tip_calc' is available.
+DEP_reconciliation       reconciliation       RECOMPUTE    rule=rule_reconciliation
+  reason: Causal descendant; trusted rule 'rule_reconciliation' is available.
+DEP_quality              quality              RECOMPUTE    rule=rule_quality
+  reason: Causal descendant; trusted rule 'rule_quality' is available.
+DEP_report               report               RECOMPUTE    rule=rule_report
+  reason: Causal descendant; trusted rule 'rule_report' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_fare_calc', 'DEP_tip_calc', 'DEP_reconciliation', 'DEP_quality', 'DEP_report']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 8.889697357008117, 'DEP_fare_calc': 6.277897599997232, 'DEP_tip_calc': 5.566024036001181, 'DEP_reconciliation': 6.294324768008664, 'DEP_quality': 6.002424103004159, 'DEP_report': 5.493491265995544, 'total': 39.125490696009365}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

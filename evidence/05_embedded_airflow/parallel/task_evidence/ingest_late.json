@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "task": "ingest_late",
+  "seconds": 41.743746054009534,
+  "data": {
+    "late_id": 100000,
+    "versions": {
+      "trips": 4,
+      "fare_calc": 2,
+      "tip_calc": 2,
+      "reconciliation": 2,
+      "quality": 2,
+      "report": 2
+    }
+  }
+}

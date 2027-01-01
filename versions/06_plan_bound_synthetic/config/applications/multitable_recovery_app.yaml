@@ -1,0 +1,11 @@
+application: multitable_recovery_app
+
+candidate_window_minutes: 15
+max_changed_rows: 10000
+
+databases:
+  - delta_recovery_multitable_test
+
+roots: []
+
+tables: []

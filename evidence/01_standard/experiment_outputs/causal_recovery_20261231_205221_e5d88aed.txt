@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : e5d88aed-3c0f-4c7d-afcb-b8e9c338b4b1
+Final Status        : PARTIAL_OR_UNKNOWN
+Database            : phase16_c085017e1a79
+Confirmed Root      : ROOT_001
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT_001                 members              EXCLUDE      rule=faulty_member_update
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_001                  orders               RECOMPUTE    rule=order_rule
+  reason: Causal descendant; trusted rule 'order_rule' is available.
+DEP_002                  payments             RECOMPUTE    rule=payment_rule
+  reason: Causal descendant; trusted rule 'payment_rule' is available.
+DEP_003                  summary              RECOMPUTE    rule=summary_rule
+  reason: Causal descendant; trusted rule 'summary_rule' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT_001', 'DEP_001']
+Preserved Events    : []
+Validation Failures : [{'event_id': 'DEP_002', 'rule_id': 'payment_rule', 'type': 'VALIDATION_FAILED'}]
+Error               : Downstream validation failed: DEP_002
+Timings (seconds)   : {'ROOT_001': 6.273398842000461, 'DEP_001': 4.102603111001372, 'total': 13.972286380998412}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

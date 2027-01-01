@@ -1,0 +1,72 @@
+[
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "native_restore",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 0,
+    "median_seconds": 24.797180667999783,
+    "min_seconds": 24.797180667999783,
+    "max_seconds": 24.797180667999783,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 33.613862954007345
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "native_restore_replay",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 30.882791313008056,
+    "min_seconds": 30.882791313008056,
+    "max_seconds": 30.882791313008056,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 38.719584732010844
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "full_rebuild",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 11.187492900004145,
+    "min_seconds": 11.187492900004145,
+    "max_seconds": 11.187492900004145,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 15.655811383010587
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "keyed_repair",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 13.397186302012415,
+    "min_seconds": 13.397186302012415,
+    "max_seconds": 13.397186302012415,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 19.948488106005243
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "selective",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 30.40034812799422,
+    "min_seconds": 30.40034812799422,
+    "max_seconds": 30.40034812799422,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 36.14446827900247
+  }
+]

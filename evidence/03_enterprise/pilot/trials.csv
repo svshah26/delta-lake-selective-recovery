@@ -1,0 +1,6 @@
+catalog,members,total_rows,fault_rows,fault_fraction,trial,seed,execution_order,method,recovery_seconds,framework_status,incorrect_rows,legitimate_update_preserved,oracle_match,cardinality_ok,expected_outcome,setup_seconds,validation_seconds,recovery_plus_validation_seconds,recovery_commits,static_inputs_unchanged,expected_commit_footprint,planned_scope_exact
+in-memory,10000,110000,10,0.001,1,30360473,1,keyed_repair,13.397186302012415,COMPLETED,0,True,True,True,True,53.12174180899456,6.551301803992828,19.948488106005243,4,True,True,True
+in-memory,10000,110000,10,0.001,1,30360473,2,selective,30.40034812799422,PASS,0,True,True,True,True,31.519132401997922,5.7441201510082465,36.14446827900247,4,True,True,True
+in-memory,10000,110000,10,0.001,1,30360473,3,native_restore_replay,30.882791313008056,COMPLETED,0,True,True,True,True,30.099115807999624,7.836793419002788,38.719584732010844,5,True,True,True
+in-memory,10000,110000,10,0.001,1,30360473,4,full_rebuild,11.187492900004145,COMPLETED,0,True,True,True,True,29.563129314992693,4.468318483006442,15.655811383010587,4,True,True,True
+in-memory,10000,110000,10,0.001,1,30360473,5,native_restore,24.797180667999783,COMPLETED,1,False,False,True,True,28.928734048007755,8.816682286007563,33.613862954007345,4,True,True,True

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "clean_quality",
+  "seconds": 35.14701757799776,
+  "data": {
+    "table": "quality",
+    "version": 0
+  }
+}

@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 62a61722-b080-4449-90f9-027604e99b0c
+Final Status        : PARTIAL_OR_UNKNOWN
+Database            : advanced_e36a6c134bf7
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault_score
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    order_totals         RECOMPUTE    rule=rule_order_totals
+  reason: Causal descendant; trusted rule 'rule_order_totals' is available.
+DEP_2                    payment_totals       RECOMPUTE    rule=rule_payment_totals
+  reason: Causal descendant; trusted rule 'rule_payment_totals' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_1']
+Preserved Events    : []
+Validation Failures : [{'event_id': 'DEP_2', 'rule_id': 'rule_payment_totals', 'type': 'VALIDATION_FAILED'}]
+Error               : Downstream validation failed: DEP_2
+Timings (seconds)   : {'ROOT': 6.391479119003634, 'DEP_1': 5.590502200007904, 'total': 17.09061342800851}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

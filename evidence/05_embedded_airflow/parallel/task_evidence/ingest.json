@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "task": "ingest",
+  "seconds": 65.4424598429905,
+  "data": {
+    "base_records": 100000,
+    "late_records": 1,
+    "source_columns": [
+      "fare_amount",
+      "tip_amount",
+      "pulocationid",
+      "trip_distance",
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "dolocationid"
+    ],
+    "source": "/home/researcher/delta_research_final_validation/data/yellow_tripdata_2024-01.parquet"
+  }
+}

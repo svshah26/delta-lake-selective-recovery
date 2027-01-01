@@ -1,0 +1,67 @@
+{
+  "dag_id": "delta_phase5_validation",
+  "run_id": "delta_external_scheduler_validation",
+  "state": "success",
+  "tasks": [
+    {
+      "task_id": "clean_fare_calc",
+      "state": "success"
+    },
+    {
+      "task_id": "clean_quality",
+      "state": "success"
+    },
+    {
+      "task_id": "clean_reconciliation",
+      "state": "success"
+    },
+    {
+      "task_id": "clean_report",
+      "state": "success"
+    },
+    {
+      "task_id": "clean_tip_calc",
+      "state": "success"
+    },
+    {
+      "task_id": "fault_fare_calc",
+      "state": "success"
+    },
+    {
+      "task_id": "fault_quality",
+      "state": "success"
+    },
+    {
+      "task_id": "fault_reconciliation",
+      "state": "success"
+    },
+    {
+      "task_id": "fault_report",
+      "state": "success"
+    },
+    {
+      "task_id": "fault_tip_calc",
+      "state": "success"
+    },
+    {
+      "task_id": "ingest",
+      "state": "success"
+    },
+    {
+      "task_id": "ingest_late",
+      "state": "success"
+    },
+    {
+      "task_id": "inject_fault",
+      "state": "success"
+    },
+    {
+      "task_id": "recover",
+      "state": "success"
+    },
+    {
+      "task_id": "validate",
+      "state": "success"
+    }
+  ]
+}

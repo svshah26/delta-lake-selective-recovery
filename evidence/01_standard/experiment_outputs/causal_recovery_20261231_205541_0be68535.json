@@ -1,0 +1,176 @@
+{
+  "run_id": "0be68535-75e5-4cce-bbe3-c0e677371d84",
+  "database": "bench_a14b1bfc42d9",
+  "root_event_id": "ROOT",
+  "root_table": "members",
+  "root_version": 1,
+  "dry_run": false,
+  "actions": [
+    {
+      "event_id": "ROOT",
+      "table_name": "members",
+      "decision": "EXCLUDE",
+      "rule_id": "fault",
+      "executable": true,
+      "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+      "read_set": [
+        "members:2705",
+        "members:2706",
+        "members:2707",
+        "members:2708",
+        "members:2709",
+        "members:2710",
+        "members:2711",
+        "members:2712",
+        "members:2713",
+        "members:2714"
+      ],
+      "write_set": [
+        "members:2705",
+        "members:2706",
+        "members:2707",
+        "members:2708",
+        "members:2709",
+        "members:2710",
+        "members:2711",
+        "members:2712",
+        "members:2713",
+        "members:2714"
+      ]
+    },
+    {
+      "event_id": "DEP_1",
+      "table_name": "orders",
+      "decision": "RECOMPUTE",
+      "rule_id": "rule_orders",
+      "executable": true,
+      "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+      "read_set": [
+        "members:2705",
+        "members:2706",
+        "members:2707",
+        "members:2708",
+        "members:2709",
+        "members:2710",
+        "members:2711",
+        "members:2712",
+        "members:2713",
+        "members:2714"
+      ],
+      "write_set": [
+        "orders:2705",
+        "orders:2706",
+        "orders:2707",
+        "orders:2708",
+        "orders:2709",
+        "orders:2710",
+        "orders:2711",
+        "orders:2712",
+        "orders:2713",
+        "orders:2714"
+      ]
+    },
+    {
+      "event_id": "DEP_2",
+      "table_name": "payments",
+      "decision": "RECOMPUTE",
+      "rule_id": "rule_payments",
+      "executable": true,
+      "reason": "Causal descendant; trusted rule 'rule_payments' is available.",
+      "read_set": [
+        "orders:2705",
+        "orders:2706",
+        "orders:2707",
+        "orders:2708",
+        "orders:2709",
+        "orders:2710",
+        "orders:2711",
+        "orders:2712",
+        "orders:2713",
+        "orders:2714"
+      ],
+      "write_set": [
+        "payments:2705",
+        "payments:2706",
+        "payments:2707",
+        "payments:2708",
+        "payments:2709",
+        "payments:2710",
+        "payments:2711",
+        "payments:2712",
+        "payments:2713",
+        "payments:2714"
+      ]
+    },
+    {
+      "event_id": "DEP_3",
+      "table_name": "summary",
+      "decision": "RECOMPUTE",
+      "rule_id": "rule_summary",
+      "executable": true,
+      "reason": "Causal descendant; trusted rule 'rule_summary' is available.",
+      "read_set": [
+        "payments:2705",
+        "payments:2706",
+        "payments:2707",
+        "payments:2708",
+        "payments:2709",
+        "payments:2710",
+        "payments:2711",
+        "payments:2712",
+        "payments:2713",
+        "payments:2714"
+      ],
+      "write_set": [
+        "summary:2705",
+        "summary:2706",
+        "summary:2707",
+        "summary:2708",
+        "summary:2709",
+        "summary:2710",
+        "summary:2711",
+        "summary:2712",
+        "summary:2713",
+        "summary:2714"
+      ]
+    }
+  ],
+  "execution_ready": true,
+  "approved": true,
+  "abstain_reasons": [],
+  "deployment_capabilities": {
+    "spark_version": "4.1.1",
+    "master": "local[4]",
+    "catalog_implementation": "in-memory",
+    "declared_profile": {
+      "writer_isolation": "isolated_synthetic",
+      "atomic_multi_table": "not_verified"
+    },
+    "execution_mode": "sequential_validated_commits",
+    "atomic_multi_table_execution": false,
+    "writer_isolation_verified_by_framework": false
+  },
+  "initial_versions": {
+    "members": 2,
+    "orders": 1,
+    "payments": 1,
+    "summary": 1
+  },
+  "status": "PASS",
+  "executed_events": [
+    "ROOT",
+    "DEP_1",
+    "DEP_2",
+    "DEP_3"
+  ],
+  "preserved_events": [],
+  "validation_failures": [],
+  "error": null,
+  "timings_seconds": {
+    "ROOT": 6.0663506889977725,
+    "DEP_1": 5.214587534999737,
+    "DEP_2": 5.230345648997172,
+    "DEP_3": 4.793871242000023,
+    "total": 21.961617704000673
+  }
+}

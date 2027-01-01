@@ -1,0 +1,30 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : b316ca5e-80aa-44ba-ab33-ca8380484ec2
+Final Status        : ABSTAIN
+Database            : None
+Confirmed Root      : None
+Root Table / Version: None / None
+Dry Run             : None
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : None
+Operator Approved   : None
+Executed Events     : []
+Preserved Events    : []
+Validation Failures : []
+Error               : ABSTAIN: Exclusive writer isolation is not declared
+Timings (seconds)   : {}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

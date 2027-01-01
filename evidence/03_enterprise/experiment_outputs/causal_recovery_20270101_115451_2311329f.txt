@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 2311329f-0708-49a8-9321-a9861c31516f
+Final Status        : PASS
+Database            : enterprise_8af4264339ab
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault_score
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    order_totals         RECOMPUTE    rule=rule_order_totals
+  reason: Causal descendant; trusted rule 'rule_order_totals' is available.
+DEP_2                    payment_totals       RECOMPUTE    rule=rule_payment_totals
+  reason: Causal descendant; trusted rule 'rule_payment_totals' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_1', 'DEP_2', 'DEP_3']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 7.166318312010844, 'DEP_1': 6.654258338006912, 'DEP_2': 6.292560340007185, 'DEP_3': 5.938582390997908, 'total': 26.855214887997136}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

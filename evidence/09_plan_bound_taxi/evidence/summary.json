@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "trials": [
+    {
+      "trial": 1,
+      "seed": 20270111,
+      "result": "PASS",
+      "recovery_seconds": 42.665487934995326,
+      "checks": {
+        "noncontiguous_sample": true,
+        "corrupt_oracle_exact": true,
+        "fault_scope_before_exact": true,
+        "planned_scope_exact": true,
+        "execution_order": true,
+        "five_callbacks_exact": true,
+        "validators_exact": true,
+        "full_independent_oracle": true,
+        "expected_table_counts": true,
+        "late_and_valid_transactions_preserved": true,
+        "one_commit_per_table": true,
+        "no_writes_during_evaluation": true,
+        "trips_exact_cdf": true,
+        "fare_calc_exact_cdf": true,
+        "tip_calc_exact_cdf": true,
+        "reconciliation_exact_cdf": true,
+        "quality_exact_cdf": true,
+        "report_exact_cdf": true
+      }
+    },
+    {
+      "trial": 2,
+      "seed": 20270112,
+      "result": "PASS",
+      "recovery_seconds": 41.463477156998124,
+      "checks": {
+        "noncontiguous_sample": true,
+        "corrupt_oracle_exact": true,
+        "fault_scope_before_exact": true,
+        "planned_scope_exact": true,
+        "execution_order": true,
+        "five_callbacks_exact": true,
+        "validators_exact": true,
+        "full_independent_oracle": true,
+        "expected_table_counts": true,
+        "late_and_valid_transactions_preserved": true,
+        "one_commit_per_table": true,
+        "no_writes_during_evaluation": true,
+        "trips_exact_cdf": true,
+        "fare_calc_exact_cdf": true,
+        "tip_calc_exact_cdf": true,
+        "reconciliation_exact_cdf": true,
+        "quality_exact_cdf": true,
+        "report_exact_cdf": true
+      }
+    },
+    {
+      "trial": 3,
+      "seed": 20270113,
+      "result": "PASS",
+      "recovery_seconds": 43.843873245001305,
+      "checks": {
+        "noncontiguous_sample": true,
+        "corrupt_oracle_exact": true,
+        "fault_scope_before_exact": true,
+        "planned_scope_exact": true,
+        "execution_order": true,
+        "five_callbacks_exact": true,
+        "validators_exact": true,
+        "full_independent_oracle": true,
+        "expected_table_counts": true,
+        "late_and_valid_transactions_preserved": true,
+        "one_commit_per_table": true,
+        "no_writes_during_evaluation": true,
+        "trips_exact_cdf": true,
+        "fare_calc_exact_cdf": true,
+        "tip_calc_exact_cdf": true,
+        "reconciliation_exact_cdf": true,
+        "quality_exact_cdf": true,
+        "report_exact_cdf": true
+      }
+    }
+  ],
+  "successful_runs": 3,
+  "mean_seconds": 42.65761277899825,
+  "median_seconds": 42.665487934995326,
+  "sample_sd_seconds": 1.1902175841024596
+}

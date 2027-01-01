@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "clean_reconciliation",
+  "seconds": 36.359703155001625,
+  "data": {
+    "table": "reconciliation",
+    "version": 0
+  }
+}

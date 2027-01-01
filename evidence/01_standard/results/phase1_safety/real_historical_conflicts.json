@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2027-01-01T01:49:44.383328+00:00",
+  "experiment": "real_delta_historical_conflicts",
+  "spark_version": "4.1.1",
+  "root_version": 1,
+  "latest_version": 6,
+  "expected_conflicts": [
+    "O002",
+    "O003"
+  ],
+  "actual_conflicts": [
+    "O002",
+    "O003"
+  ],
+  "checks": {
+    "root_records_discovered": true,
+    "independent_column_change_allowed": true,
+    "historical_same_cell_conflict_detected": true,
+    "delete_reinsert_conflict_detected": true,
+    "exact_conflict_scope": true,
+    "validation_did_not_mutate_table": true
+  },
+  "result": "PASS"
+}

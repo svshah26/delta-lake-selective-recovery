@@ -1,0 +1,10 @@
+Python 3.12.3
+Spark 4.1.1 Delta 4.3.1
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/sda2      ext4  343G  118G  210G  37% /
+               total        used        free      shared  buff/cache   available
+Mem:            39Gi       4.3Gi        29Gi        11Mi       6.2Gi        34Gi
+Swap:          8.0Gi          0B       8.0Gi

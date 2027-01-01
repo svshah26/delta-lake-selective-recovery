@@ -1,0 +1,72 @@
+[
+  {
+    "catalog": "hive",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "native_restore",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 0,
+    "median_seconds": 25.795774072001223,
+    "min_seconds": 25.795774072001223,
+    "max_seconds": 25.795774072001223,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 35.29080610300298
+  },
+  {
+    "catalog": "hive",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "native_restore_replay",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 32.26105695600563,
+    "min_seconds": 32.26105695600563,
+    "max_seconds": 32.26105695600563,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 40.78222876199288
+  },
+  {
+    "catalog": "hive",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "full_rebuild",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 10.100655034999363,
+    "min_seconds": 10.100655034999363,
+    "max_seconds": 10.100655034999363,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 15.790926094996394
+  },
+  {
+    "catalog": "hive",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "keyed_repair",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 14.599881903995993,
+    "min_seconds": 14.599881903995993,
+    "max_seconds": 14.599881903995993,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 20.84732539599645
+  },
+  {
+    "catalog": "hive",
+    "members": 10000,
+    "fault_rows": 10,
+    "method": "selective",
+    "trials": 1,
+    "expected_outcomes": 1,
+    "oracle_matches": 1,
+    "median_seconds": 32.77261465000629,
+    "min_seconds": 32.77261465000629,
+    "max_seconds": 32.77261465000629,
+    "sample_stdev_seconds": null,
+    "median_recovery_plus_validation_seconds": 38.415513084008126
+  }
+]

@@ -1,0 +1,1128 @@
+[
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "total_rows": 110000,
+    "fault_rows": 10,
+    "fault_fraction": 0.001,
+    "trial": 1,
+    "seed": 30360473,
+    "execution_order": 1,
+    "method": "keyed_repair",
+    "fault_start": 7784,
+    "setup_seconds": 53.12174180899456,
+    "recovery_seconds": 13.397186302012415,
+    "framework_status": "COMPLETED",
+    "framework_report": {},
+    "deployment_gate_checks": {},
+    "incorrect_rows": 0,
+    "cardinality_ok": true,
+    "legitimate_update_preserved": true,
+    "oracle_match": true,
+    "oracle_details": {
+      "members": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "order_lines": {
+        "n": 40000,
+        "distinct_n": 40000,
+        "bad": 0,
+        "expected_n": 40000
+      },
+      "payment_lines": {
+        "n": 30000,
+        "distinct_n": 30000,
+        "bad": 0,
+        "expected_n": 30000
+      },
+      "order_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "payment_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "summary": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      }
+    },
+    "validation_seconds": 6.551301803992828,
+    "recovery_plus_validation_seconds": 19.948488106005243,
+    "versions_before": {
+      "members": 2,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 1,
+      "payment_totals": 1,
+      "summary": 1
+    },
+    "versions_after": {
+      "members": 3,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 2,
+      "payment_totals": 2,
+      "summary": 2
+    },
+    "commit_evidence": {
+      "members": [
+        {
+          "version": 3,
+          "operation": "UPDATE",
+          "operationMetrics": {
+            "numDeletionVectorsUpdated": "0",
+            "numAddedFiles": "1",
+            "executionTimeMs": "1499",
+            "numDeletionVectorsRemoved": "0",
+            "numUpdatedRows": "10",
+            "numRemovedFiles": "1",
+            "rewriteTimeMs": "382",
+            "numRemovedBytes": "14143",
+            "scanTimeMs": "1116",
+            "numCopiedRows": "2490",
+            "numDeletionVectorsAdded": "0",
+            "numAddedChangeFiles": "1",
+            "numAddedBytes": "12542"
+          },
+          "userMetadata": null
+        }
+      ],
+      "order_lines": [],
+      "payment_lines": [],
+      "order_totals": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "62524",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "1050",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2648",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "468",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "1125",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "62524"
+          },
+          "userMetadata": null
+        }
+      ],
+      "payment_totals": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "57181",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "736",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2094",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "403",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "951",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "57181"
+          },
+          "userMetadata": null
+        }
+      ],
+      "summary": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "82107",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "1000",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2400",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "412",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "980",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "82111"
+          },
+          "userMetadata": null
+        }
+      ]
+    },
+    "recovery_commits": 4,
+    "static_inputs_unchanged": true,
+    "expected_commit_footprint": true,
+    "planned_scope_exact": true,
+    "expected_outcome": true
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "total_rows": 110000,
+    "fault_rows": 10,
+    "fault_fraction": 0.001,
+    "trial": 1,
+    "seed": 30360473,
+    "execution_order": 2,
+    "method": "selective",
+    "fault_start": 7784,
+    "setup_seconds": 31.519132401997922,
+    "recovery_seconds": 30.40034812799422,
+    "framework_status": "PASS",
+    "framework_report": {
+      "run_id": "df0a99ac-0865-403a-92dc-fbdbb3dd1320",
+      "database": "enterprise_b8e5f6421a13",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "fault_score",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:7784",
+            "members:7785",
+            "members:7786",
+            "members:7787",
+            "members:7788",
+            "members:7789",
+            "members:7790",
+            "members:7791",
+            "members:7792",
+            "members:7793"
+          ],
+          "write_set": [
+            "members:7784",
+            "members:7785",
+            "members:7786",
+            "members:7787",
+            "members:7788",
+            "members:7789",
+            "members:7790",
+            "members:7791",
+            "members:7792",
+            "members:7793"
+          ]
+        },
+        {
+          "event_id": "DEP_1",
+          "table_name": "order_totals",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_order_totals",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_order_totals' is available.",
+          "read_set": [
+            "members:7784",
+            "members:7785",
+            "members:7786",
+            "members:7787",
+            "members:7788",
+            "members:7789",
+            "members:7790",
+            "members:7791",
+            "members:7792",
+            "members:7793",
+            "order_lines:31136",
+            "order_lines:31137",
+            "order_lines:31138",
+            "order_lines:31139",
+            "order_lines:31140",
+            "order_lines:31141",
+            "order_lines:31142",
+            "order_lines:31143",
+            "order_lines:31144",
+            "order_lines:31145",
+            "order_lines:31146",
+            "order_lines:31147",
+            "order_lines:31148",
+            "order_lines:31149",
+            "order_lines:31150",
+            "order_lines:31151",
+            "order_lines:31152",
+            "order_lines:31153",
+            "order_lines:31154",
+            "order_lines:31155",
+            "order_lines:31156",
+            "order_lines:31157",
+            "order_lines:31158",
+            "order_lines:31159",
+            "order_lines:31160",
+            "order_lines:31161",
+            "order_lines:31162",
+            "order_lines:31163",
+            "order_lines:31164",
+            "order_lines:31165",
+            "order_lines:31166",
+            "order_lines:31167",
+            "order_lines:31168",
+            "order_lines:31169",
+            "order_lines:31170",
+            "order_lines:31171",
+            "order_lines:31172",
+            "order_lines:31173",
+            "order_lines:31174",
+            "order_lines:31175"
+          ],
+          "write_set": [
+            "order_totals:7784",
+            "order_totals:7785",
+            "order_totals:7786",
+            "order_totals:7787",
+            "order_totals:7788",
+            "order_totals:7789",
+            "order_totals:7790",
+            "order_totals:7791",
+            "order_totals:7792",
+            "order_totals:7793"
+          ]
+        },
+        {
+          "event_id": "DEP_2",
+          "table_name": "payment_totals",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_payment_totals",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_payment_totals' is available.",
+          "read_set": [
+            "members:7784",
+            "members:7785",
+            "members:7786",
+            "members:7787",
+            "members:7788",
+            "members:7789",
+            "members:7790",
+            "members:7791",
+            "members:7792",
+            "members:7793",
+            "payment_lines:23352",
+            "payment_lines:23353",
+            "payment_lines:23354",
+            "payment_lines:23355",
+            "payment_lines:23356",
+            "payment_lines:23357",
+            "payment_lines:23358",
+            "payment_lines:23359",
+            "payment_lines:23360",
+            "payment_lines:23361",
+            "payment_lines:23362",
+            "payment_lines:23363",
+            "payment_lines:23364",
+            "payment_lines:23365",
+            "payment_lines:23366",
+            "payment_lines:23367",
+            "payment_lines:23368",
+            "payment_lines:23369",
+            "payment_lines:23370",
+            "payment_lines:23371",
+            "payment_lines:23372",
+            "payment_lines:23373",
+            "payment_lines:23374",
+            "payment_lines:23375",
+            "payment_lines:23376",
+            "payment_lines:23377",
+            "payment_lines:23378",
+            "payment_lines:23379",
+            "payment_lines:23380",
+            "payment_lines:23381"
+          ],
+          "write_set": [
+            "payment_totals:7784",
+            "payment_totals:7785",
+            "payment_totals:7786",
+            "payment_totals:7787",
+            "payment_totals:7788",
+            "payment_totals:7789",
+            "payment_totals:7790",
+            "payment_totals:7791",
+            "payment_totals:7792",
+            "payment_totals:7793"
+          ]
+        },
+        {
+          "event_id": "DEP_3",
+          "table_name": "summary",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_summary",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_summary' is available.",
+          "read_set": [
+            "order_totals:7784",
+            "order_totals:7785",
+            "order_totals:7786",
+            "order_totals:7787",
+            "order_totals:7788",
+            "order_totals:7789",
+            "order_totals:7790",
+            "order_totals:7791",
+            "order_totals:7792",
+            "order_totals:7793",
+            "payment_totals:7784",
+            "payment_totals:7785",
+            "payment_totals:7786",
+            "payment_totals:7787",
+            "payment_totals:7788",
+            "payment_totals:7789",
+            "payment_totals:7790",
+            "payment_totals:7791",
+            "payment_totals:7792",
+            "payment_totals:7793"
+          ],
+          "write_set": [
+            "summary:7784",
+            "summary:7785",
+            "summary:7786",
+            "summary:7787",
+            "summary:7788",
+            "summary:7789",
+            "summary:7790",
+            "summary:7791",
+            "summary:7792",
+            "summary:7793"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 2,
+        "order_lines": 0,
+        "payment_lines": 0,
+        "order_totals": 1,
+        "payment_totals": 1,
+        "summary": 1
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEP_1",
+        "DEP_2",
+        "DEP_3"
+      ],
+      "preserved_events": [],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 6.843504930991912,
+        "DEP_1": 6.335810371994739,
+        "DEP_2": 5.9406429570080945,
+        "DEP_3": 5.7586117979954,
+        "total": 25.74272750399541
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_105410_df0a99ac.txt"
+    },
+    "deployment_gate_checks": {
+      "unknown_isolation_abstains": true,
+      "unimplemented_atomic_mode_abstains": true
+    },
+    "incorrect_rows": 0,
+    "cardinality_ok": true,
+    "legitimate_update_preserved": true,
+    "oracle_match": true,
+    "oracle_details": {
+      "members": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "order_lines": {
+        "n": 40000,
+        "distinct_n": 40000,
+        "bad": 0,
+        "expected_n": 40000
+      },
+      "payment_lines": {
+        "n": 30000,
+        "distinct_n": 30000,
+        "bad": 0,
+        "expected_n": 30000
+      },
+      "order_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "payment_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "summary": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      }
+    },
+    "validation_seconds": 5.7441201510082465,
+    "recovery_plus_validation_seconds": 36.14446827900247,
+    "versions_before": {
+      "members": 2,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 1,
+      "payment_totals": 1,
+      "summary": 1
+    },
+    "versions_after": {
+      "members": 3,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 2,
+      "payment_totals": 2,
+      "summary": 2
+    },
+    "commit_evidence": {
+      "members": [
+        {
+          "version": 3,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "2500",
+            "numTargetBytesAdded": "13969",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "594",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2309",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "2490",
+            "rewriteTimeMs": "439",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "1271",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "12557"
+          },
+          "userMetadata": "event_id=REC_df0a99ac_ROOT;actor=recovery;phase=root_restore;lineage_status=complete;read_set=members:7784,members:7785,members:7786,members:7787,members:7788,members:7789,members:7790,members:7791,members:7792,members:7793;write_set=members:7784,members:7785,members:7786,members:7787,members:7788,members:7789,members:7790,members:7791,members:7792,members:7793;rule=cdf_preimage;run_id=df0a99ac-0865-403a-92dc-fbdbb3dd1320"
+        }
+      ],
+      "order_lines": [],
+      "payment_lines": [],
+      "order_totals": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "62524",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "859",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2403",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "440",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "1099",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "62524"
+          },
+          "userMetadata": "event_id=REC_df0a99ac_DEP_1;actor=recovery;phase=recompute;lineage_status=complete;read_set=members:7784,members:7785,members:7786,members:7787,members:7788,members:7789,members:7790,members:7791,members:7792,members:7793,order_lines:31136,order_lines:31137,order_lines:31138,order_lines:31139,order_lines:31140,order_lines:31141,order_lines:31142,order_lines:31143,order_lines:31144,order_lines:31145,order_lines:31146,order_lines:31147,order_lines:31148,order_lines:31149,order_lines:31150,order_lines:31151,order_lines:31152,order_lines:31153,order_lines:31154,order_lines:31155,order_lines:31156,order_lines:31157,order_lines:31158,order_lines:31159,order_lines:31160,order_lines:31161,order_lines:31162,order_lines:31163,order_lines:31164,order_lines:31165,order_lines:31166,order_lines:31167,order_lines:31168,order_lines:31169,order_lines:31170,order_lines:31171,order_lines:31172,order_lines:31173,order_lines:31174,order_lines:31175;write_set=order_totals:7784,order_totals:7785,order_totals:7786,order_totals:7787,order_totals:7788,order_totals:7789,order_totals:7790,order_totals:7791,order_totals:7792,order_totals:7793;rule=rule_order_totals;run_id=df0a99ac-0865-403a-92dc-fbdbb3dd1320"
+        }
+      ],
+      "payment_totals": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "57178",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "764",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2216",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "392",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "1056",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "57178"
+          },
+          "userMetadata": "event_id=REC_df0a99ac_DEP_2;actor=recovery;phase=recompute;lineage_status=complete;read_set=members:7784,members:7785,members:7786,members:7787,members:7788,members:7789,members:7790,members:7791,members:7792,members:7793,payment_lines:23352,payment_lines:23353,payment_lines:23354,payment_lines:23355,payment_lines:23356,payment_lines:23357,payment_lines:23358,payment_lines:23359,payment_lines:23360,payment_lines:23361,payment_lines:23362,payment_lines:23363,payment_lines:23364,payment_lines:23365,payment_lines:23366,payment_lines:23367,payment_lines:23368,payment_lines:23369,payment_lines:23370,payment_lines:23371,payment_lines:23372,payment_lines:23373,payment_lines:23374,payment_lines:23375,payment_lines:23376,payment_lines:23377,payment_lines:23378,payment_lines:23379,payment_lines:23380,payment_lines:23381;write_set=payment_totals:7784,payment_totals:7785,payment_totals:7786,payment_totals:7787,payment_totals:7788,payment_totals:7789,payment_totals:7790,payment_totals:7791,payment_totals:7792,payment_totals:7793;rule=rule_payment_totals;run_id=df0a99ac-0865-403a-92dc-fbdbb3dd1320"
+        }
+      ],
+      "summary": [
+        {
+          "version": 2,
+          "operation": "MERGE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numTargetBytesAdded": "82107",
+            "numTargetRowsInserted": "0",
+            "numTargetRowsMatchedDeleted": "0",
+            "numTargetFilesAdded": "1",
+            "materializeSourceTimeMs": "627",
+            "numTargetFilesRemoved": "1",
+            "numTargetRowsMatchedUpdated": "10",
+            "executionTimeMs": "2081",
+            "numTargetDeletionVectorsUpdated": "0",
+            "numTargetRowsCopied": "9990",
+            "rewriteTimeMs": "360",
+            "numTargetRowsUpdated": "10",
+            "numTargetDeletionVectorsRemoved": "0",
+            "numTargetRowsDeleted": "0",
+            "scanTimeMs": "1089",
+            "numSourceRows": "10",
+            "numTargetDeletionVectorsAdded": "0",
+            "numTargetChangeFilesAdded": "1",
+            "numTargetRowsNotMatchedBySourceUpdated": "0",
+            "numTargetRowsNotMatchedBySourceDeleted": "0",
+            "numTargetBytesRemoved": "82111"
+          },
+          "userMetadata": "event_id=REC_df0a99ac_DEP_3;actor=recovery;phase=recompute;lineage_status=complete;read_set=order_totals:7784,order_totals:7785,order_totals:7786,order_totals:7787,order_totals:7788,order_totals:7789,order_totals:7790,order_totals:7791,order_totals:7792,order_totals:7793,payment_totals:7784,payment_totals:7785,payment_totals:7786,payment_totals:7787,payment_totals:7788,payment_totals:7789,payment_totals:7790,payment_totals:7791,payment_totals:7792,payment_totals:7793;write_set=summary:7784,summary:7785,summary:7786,summary:7787,summary:7788,summary:7789,summary:7790,summary:7791,summary:7792,summary:7793;rule=rule_summary;run_id=df0a99ac-0865-403a-92dc-fbdbb3dd1320"
+        }
+      ]
+    },
+    "recovery_commits": 4,
+    "static_inputs_unchanged": true,
+    "expected_commit_footprint": true,
+    "planned_scope_exact": true,
+    "expected_outcome": true
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "total_rows": 110000,
+    "fault_rows": 10,
+    "fault_fraction": 0.001,
+    "trial": 1,
+    "seed": 30360473,
+    "execution_order": 3,
+    "method": "native_restore_replay",
+    "fault_start": 7784,
+    "setup_seconds": 30.099115807999624,
+    "recovery_seconds": 30.882791313008056,
+    "framework_status": "COMPLETED",
+    "framework_report": {},
+    "deployment_gate_checks": {},
+    "incorrect_rows": 0,
+    "cardinality_ok": true,
+    "legitimate_update_preserved": true,
+    "oracle_match": true,
+    "oracle_details": {
+      "members": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "order_lines": {
+        "n": 40000,
+        "distinct_n": 40000,
+        "bad": 0,
+        "expected_n": 40000
+      },
+      "payment_lines": {
+        "n": 30000,
+        "distinct_n": 30000,
+        "bad": 0,
+        "expected_n": 30000
+      },
+      "order_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "payment_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "summary": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      }
+    },
+    "validation_seconds": 7.836793419002788,
+    "recovery_plus_validation_seconds": 38.719584732010844,
+    "versions_before": {
+      "members": 2,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 1,
+      "payment_totals": 1,
+      "summary": 1
+    },
+    "versions_after": {
+      "members": 4,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 2,
+      "payment_totals": 2,
+      "summary": 2
+    },
+    "commit_evidence": {
+      "members": [
+        {
+          "version": 4,
+          "operation": "UPDATE",
+          "operationMetrics": {
+            "numDeletionVectorsUpdated": "0",
+            "numAddedFiles": "1",
+            "executionTimeMs": "2613",
+            "numDeletionVectorsRemoved": "0",
+            "numUpdatedRows": "1",
+            "numRemovedFiles": "1",
+            "rewriteTimeMs": "322",
+            "numRemovedBytes": "13668",
+            "scanTimeMs": "2290",
+            "numCopiedRows": "2499",
+            "numDeletionVectorsAdded": "0",
+            "numAddedChangeFiles": "1",
+            "numAddedBytes": "12542"
+          },
+          "userMetadata": null
+        },
+        {
+          "version": 3,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "12557",
+            "tableSizeAfterRestore": "49967",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "12307",
+            "numOfFilesAfterRestore": "4",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "order_lines": [],
+      "payment_lines": [],
+      "order_totals": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "62524",
+            "tableSizeAfterRestore": "62295",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "62295",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "payment_totals": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "57181",
+            "tableSizeAfterRestore": "56941",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "56941",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "summary": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "82111",
+            "tableSizeAfterRestore": "81879",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "81879",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ]
+    },
+    "recovery_commits": 5,
+    "static_inputs_unchanged": true,
+    "expected_commit_footprint": true,
+    "planned_scope_exact": true,
+    "expected_outcome": true
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "total_rows": 110000,
+    "fault_rows": 10,
+    "fault_fraction": 0.001,
+    "trial": 1,
+    "seed": 30360473,
+    "execution_order": 4,
+    "method": "full_rebuild",
+    "fault_start": 7784,
+    "setup_seconds": 29.563129314992693,
+    "recovery_seconds": 11.187492900004145,
+    "framework_status": "COMPLETED",
+    "framework_report": {},
+    "deployment_gate_checks": {},
+    "incorrect_rows": 0,
+    "cardinality_ok": true,
+    "legitimate_update_preserved": true,
+    "oracle_match": true,
+    "oracle_details": {
+      "members": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "order_lines": {
+        "n": 40000,
+        "distinct_n": 40000,
+        "bad": 0,
+        "expected_n": 40000
+      },
+      "payment_lines": {
+        "n": 30000,
+        "distinct_n": 30000,
+        "bad": 0,
+        "expected_n": 30000
+      },
+      "order_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "payment_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "summary": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      }
+    },
+    "validation_seconds": 4.468318483006442,
+    "recovery_plus_validation_seconds": 15.655811383010587,
+    "versions_before": {
+      "members": 2,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 1,
+      "payment_totals": 1,
+      "summary": 1
+    },
+    "versions_after": {
+      "members": 3,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 2,
+      "payment_totals": 2,
+      "summary": 2
+    },
+    "commit_evidence": {
+      "members": [
+        {
+          "version": 3,
+          "operation": "WRITE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numRemovedBytes": "50217",
+            "numRemovedFiles": "4",
+            "numOutputBytes": "49970",
+            "numFiles": "4"
+          },
+          "userMetadata": null
+        }
+      ],
+      "order_lines": [],
+      "payment_lines": [],
+      "order_totals": [
+        {
+          "version": 2,
+          "operation": "WRITE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numRemovedBytes": "62524",
+            "numRemovedFiles": "1",
+            "numOutputBytes": "62295",
+            "numFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "payment_totals": [
+        {
+          "version": 2,
+          "operation": "WRITE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numRemovedBytes": "57178",
+            "numRemovedFiles": "1",
+            "numOutputBytes": "56939",
+            "numFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "summary": [
+        {
+          "version": 2,
+          "operation": "WRITE",
+          "operationMetrics": {
+            "numOutputRows": "10000",
+            "numRemovedBytes": "82111",
+            "numRemovedFiles": "1",
+            "numOutputBytes": "81879",
+            "numFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ]
+    },
+    "recovery_commits": 4,
+    "static_inputs_unchanged": true,
+    "expected_commit_footprint": true,
+    "planned_scope_exact": true,
+    "expected_outcome": true
+  },
+  {
+    "catalog": "in-memory",
+    "members": 10000,
+    "total_rows": 110000,
+    "fault_rows": 10,
+    "fault_fraction": 0.001,
+    "trial": 1,
+    "seed": 30360473,
+    "execution_order": 5,
+    "method": "native_restore",
+    "fault_start": 7784,
+    "setup_seconds": 28.928734048007755,
+    "recovery_seconds": 24.797180667999783,
+    "framework_status": "COMPLETED",
+    "framework_report": {},
+    "deployment_gate_checks": {},
+    "incorrect_rows": 1,
+    "cardinality_ok": true,
+    "legitimate_update_preserved": false,
+    "oracle_match": false,
+    "oracle_details": {
+      "members": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 1,
+        "expected_n": 10000
+      },
+      "order_lines": {
+        "n": 40000,
+        "distinct_n": 40000,
+        "bad": 0,
+        "expected_n": 40000
+      },
+      "payment_lines": {
+        "n": 30000,
+        "distinct_n": 30000,
+        "bad": 0,
+        "expected_n": 30000
+      },
+      "order_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "payment_totals": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      },
+      "summary": {
+        "n": 10000,
+        "distinct_n": 10000,
+        "bad": 0,
+        "expected_n": 10000
+      }
+    },
+    "validation_seconds": 8.816682286007563,
+    "recovery_plus_validation_seconds": 33.613862954007345,
+    "versions_before": {
+      "members": 2,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 1,
+      "payment_totals": 1,
+      "summary": 1
+    },
+    "versions_after": {
+      "members": 3,
+      "order_lines": 0,
+      "payment_lines": 0,
+      "order_totals": 2,
+      "payment_totals": 2,
+      "summary": 2
+    },
+    "commit_evidence": {
+      "members": [
+        {
+          "version": 3,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "12557",
+            "tableSizeAfterRestore": "49967",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "12307",
+            "numOfFilesAfterRestore": "4",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "order_lines": [],
+      "payment_lines": [],
+      "order_totals": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "62524",
+            "tableSizeAfterRestore": "62295",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "62295",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "payment_totals": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "57178",
+            "tableSizeAfterRestore": "56939",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "56939",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ],
+      "summary": [
+        {
+          "version": 2,
+          "operation": "RESTORE",
+          "operationMetrics": {
+            "removedFilesSize": "82111",
+            "tableSizeAfterRestore": "81879",
+            "numRemovedFiles": "1",
+            "restoredFilesSize": "81879",
+            "numOfFilesAfterRestore": "1",
+            "numRestoredFiles": "1"
+          },
+          "userMetadata": null
+        }
+      ]
+    },
+    "recovery_commits": 4,
+    "static_inputs_unchanged": true,
+    "expected_commit_footprint": true,
+    "planned_scope_exact": true,
+    "expected_outcome": true
+  }
+]

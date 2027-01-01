@@ -1,0 +1,98 @@
+[
+  {
+    "archive": "delta_research_consolidated.tar.gz",
+    "sha256": "666d544e2ddae5494391c742b2054ceb61a5803e03b0249fcc302d3521fdd469",
+    "destination": "versions/01_consolidated",
+    "selected_files": 88
+  },
+  {
+    "archive": "delta_research_enterprise.tar.gz",
+    "sha256": "599c316316f7c85651a428a2ab84e15dd449b78f1c17b8bdec66674b8f08cf05",
+    "destination": "versions/02_enterprise",
+    "selected_files": 93
+  },
+  {
+    "archive": "delta_research_advanced_validation.tar.gz",
+    "sha256": "9be7386d015790d5b44102a32966143eb850e17acd9d85deb0d7702a2ca04a53",
+    "destination": "versions/03_advanced",
+    "selected_files": 101
+  },
+  {
+    "archive": "delta_research_final_validation.tar.gz",
+    "sha256": "23e9fe485b9ecb95c62884868cda99944fc2fd9ee03b1c994f6e7d95a0a434f7",
+    "destination": "versions/04_embedded_airflow",
+    "selected_files": 110
+  },
+  {
+    "archive": "delta_research_external_deployment.tar.gz",
+    "sha256": "b55a292b60e178f9f2633da2d460a451b93e14e8bedc55fea2590bb2f5e2b9c8",
+    "destination": "versions/05_external_hive",
+    "selected_files": 115
+  },
+  {
+    "archive": "delta_plan_driven_validation.tar.gz",
+    "sha256": "29855a8820de1966cad57ea5bf10ce87e47c908d62aec6aa8504190a23638eb0",
+    "destination": "versions/06_plan_bound_synthetic",
+    "selected_files": 84
+  },
+  {
+    "archive": "delta_taxi_plan_validation.tar.gz",
+    "sha256": "b3b206010650f7429cd6823fb0fde617a080756e092974e4d412a81b91e9e5bb",
+    "destination": "versions/07_plan_bound_taxi",
+    "selected_files": 88
+  },
+  {
+    "archive": "delta_standard_results.tar.gz",
+    "sha256": "29fce082bcd25093e5e39ab4a2f4215de9277f489a873716f5c8fdb25529932c",
+    "destination": "evidence/01_standard",
+    "selected_files": 40
+  },
+  {
+    "archive": "delta_large_results.tar.gz",
+    "sha256": "edb5527a3cefea102a1608485c55813e26c2fc3facc7585d7c61b1c63ebca96a",
+    "destination": "evidence/02_large",
+    "selected_files": 28
+  },
+  {
+    "archive": "delta_enterprise_results.tar.gz",
+    "sha256": "b189b29bbce101a44e8b8b540e2574baf0ab27fab6ccae48c1b2d44e3021a721",
+    "destination": "evidence/03_enterprise",
+    "selected_files": 70
+  },
+  {
+    "archive": "delta_advanced_results.tar.gz",
+    "sha256": "a9a62e8e441ff32be9537b21f43968d39c18d7b497d04a18dce102a86ec503e6",
+    "destination": "evidence/04_advanced",
+    "selected_files": 68
+  },
+  {
+    "archive": "delta_final_results.tar.gz",
+    "sha256": "bcece3daea0ced53f521ab1c42444eafd900bf2595de96268807a7fa6c2a5f9a",
+    "destination": "evidence/05_embedded_airflow",
+    "selected_files": 49
+  },
+  {
+    "archive": "delta_external_deployment_results.tar.gz",
+    "sha256": "855b6cba1bcaf5cd2ee68efa54f1fc7dec6f9ae608f44dd9457e125d3b609ac2",
+    "destination": "evidence/06_external_hive",
+    "selected_files": 25
+  },
+  {
+    "archive": "delta_external_repeats_20270101T204942Z_317573.tar.gz",
+    "sha256": "272cbe2d2ccb3c5ecad8a9dc9f628b30cf938d0e2ac925077a85e55b429de4c4",
+    "destination": "evidence/07_external_hive_repeats",
+    "selected_files": 51
+  },
+  {
+    "archive": "delta_plan_driven_results_20270101T215450Z_345856.tar.gz",
+    "sha256": "1e4203259063bdb7ab443d817228a53cae170a58a3760aa1fa8d67b75a928c0f",
+    "destination": "evidence/08_plan_bound_synthetic",
+    "selected_files": 10
+  },
+  {
+    "archive": "delta_taxi_plan_results_20270101T222537Z_352215.tar.gz",
+    "sha256": "8b375d65839bcfe954f924c9e8f2b84396c15803b725c5d61a9fb7b765ad65a7",
+    "destination": "evidence/09_plan_bound_taxi",
+    "selected_files": 14
+  }
+]

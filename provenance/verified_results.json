@@ -1,0 +1,174 @@
+{
+  "standard": {
+    "trials": 27,
+    "methods": {
+      "full_rebuild": {
+        "oracle_matches": 9,
+        "trials": 9,
+        "median_recovery_s": 9.50493569199898
+      },
+      "selective": {
+        "oracle_matches": 9,
+        "trials": 9,
+        "median_recovery_s": 22.608474355001817
+      },
+      "native_restore": {
+        "oracle_matches": 0,
+        "trials": 9,
+        "median_recovery_s": 24.525188192001224
+      }
+    }
+  },
+  "large": {
+    "trials": 9,
+    "methods": {
+      "native_restore": {
+        "oracle_matches": 0,
+        "trials": 3,
+        "median_recovery_s": 27.721499570994638
+      },
+      "full_rebuild": {
+        "oracle_matches": 3,
+        "trials": 3,
+        "median_recovery_s": 15.008486670005368
+      },
+      "selective": {
+        "oracle_matches": 3,
+        "trials": 3,
+        "median_recovery_s": 40.22968203900382
+      }
+    }
+  },
+  "enterprise": {
+    "trials": 90,
+    "methods": {
+      "selective": {
+        "oracle_matches": 18,
+        "trials": 18,
+        "median_recovery_s": 32.06360269349534
+      },
+      "full_rebuild": {
+        "oracle_matches": 18,
+        "trials": 18,
+        "median_recovery_s": 12.777085467496363
+      },
+      "native_restore": {
+        "oracle_matches": 0,
+        "trials": 18,
+        "median_recovery_s": 24.344648266494914
+      },
+      "keyed_repair": {
+        "oracle_matches": 18,
+        "trials": 18,
+        "median_recovery_s": 13.276291771493561
+      },
+      "native_restore_replay": {
+        "oracle_matches": 18,
+        "trials": 18,
+        "median_recovery_s": 28.9644752949971
+      }
+    }
+  },
+  "pilot": {
+    "trials": 5,
+    "methods": {
+      "keyed_repair": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 13.397186302012415
+      },
+      "selective": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 30.40034812799422
+      },
+      "native_restore_replay": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 30.882791313008056
+      },
+      "full_rebuild": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 11.187492900004145
+      },
+      "native_restore": {
+        "oracle_matches": 0,
+        "trials": 1,
+        "median_recovery_s": 24.797180667999783
+      }
+    }
+  },
+  "hive_pilot": {
+    "trials": 5,
+    "methods": {
+      "keyed_repair": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 14.599881903995993
+      },
+      "selective": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 32.77261465000629
+      },
+      "native_restore_replay": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 32.26105695600563
+      },
+      "full_rebuild": {
+        "oracle_matches": 1,
+        "trials": 1,
+        "median_recovery_s": 10.100655034999363
+      },
+      "native_restore": {
+        "oracle_matches": 0,
+        "trials": 1,
+        "median_recovery_s": 25.795774072001223
+      }
+    }
+  },
+  "safety": {
+    "trials": 5,
+    "passed": 5
+  },
+  "profiling": {
+    "trials": 24,
+    "passed": 24
+  },
+  "embedded_airflow": {
+    "runs": 2,
+    "recovery_s": [
+      54.5942621610011,
+      45.32309341800283
+    ],
+    "oracle_rows_per_run": 600006
+  },
+  "external_hive": {
+    "runs": 3,
+    "recovery_s": [
+      66.75347408199741,
+      62.115882935002446,
+      63.73369718999311
+    ],
+    "oracle_rows_per_run": 600006
+  },
+  "plan_bound_synthetic": {
+    "cases": 4,
+    "checks": 37
+  },
+  "plan_bound_taxi": {
+    "runs": 3,
+    "checks": 54,
+    "recovery_s": [
+      42.665487934995326,
+      41.463477156998124,
+      43.843873245001305
+    ],
+    "mean_s": 42.65761277899825,
+    "sample_sd_s": 1.1902175841024596,
+    "rows_per_run": 600006
+  },
+  "taxi_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+}

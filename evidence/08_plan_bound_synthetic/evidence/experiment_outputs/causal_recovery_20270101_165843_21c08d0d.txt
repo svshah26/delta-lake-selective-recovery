@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 21c08d0d-1728-45eb-a59c-3f665c47467a
+Final Status        : PASS
+Database            : planbound_d04179ed551a
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=faulty_deployment
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_orders               orders               RECOMPUTE    rule=rule_orders
+  reason: Causal descendant; trusted rule 'rule_orders' is available.
+DEP_payments             payments             RECOMPUTE    rule=rule_payments
+  reason: Causal descendant; trusted rule 'rule_payments' is available.
+DEP_summary              summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_orders', 'DEP_payments', 'DEP_summary']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 7.151490945994738, 'DEP_orders': 6.276484251997317, 'DEP_payments': 6.454010121000465, 'DEP_summary': 6.920392034997349, 'total': 27.423280080009135}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

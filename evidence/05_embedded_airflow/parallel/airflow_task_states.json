@@ -1,0 +1,86 @@
+{
+  "dag_run_id": "manual__2027-01-01T00:00:00+00:00",
+  "dag_state": "success",
+  "task_states": {
+    "clean_fare_calc": "success",
+    "clean_quality": "success",
+    "clean_reconciliation": "success",
+    "clean_report": "success",
+    "clean_tip_calc": "success",
+    "fault_fare_calc": "success",
+    "fault_quality": "success",
+    "fault_reconciliation": "success",
+    "fault_report": "success",
+    "fault_tip_calc": "success",
+    "ingest": "success",
+    "ingest_late": "success",
+    "inject_fault": "success",
+    "recover": "success",
+    "validate": "success"
+  },
+  "task_evidence_states": {
+    "ingest": "PASS",
+    "clean_fare_calc": "PASS",
+    "clean_tip_calc": "PASS",
+    "clean_reconciliation": "PASS",
+    "clean_quality": "PASS",
+    "clean_report": "PASS",
+    "inject_fault": "PASS",
+    "fault_fare_calc": "PASS",
+    "fault_tip_calc": "PASS",
+    "fault_reconciliation": "PASS",
+    "fault_quality": "PASS",
+    "fault_report": "PASS",
+    "ingest_late": "PASS",
+    "recover": "PASS",
+    "validate": "PASS"
+  },
+  "result": {
+    "status": "PASS",
+    "checks": {
+      "full_independent_oracle": true,
+      "versions_unchanged_during_validation": true,
+      "all_faulty_rows_corrected": true,
+      "six_recovery_commits": true
+    },
+    "oracle": {
+      "trips": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "fare_calc": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "tip_calc": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "reconciliation": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "quality": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "report": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      }
+    },
+    "rows_per_table": 100001,
+    "total_rows": 600006,
+    "variant": "parallel",
+    "faults": 100,
+    "recovery_seconds": 45.32309341800283,
+    "snapshot_calls": 15,
+    "snapshot_seconds": 10.613421478003147
+  }
+}

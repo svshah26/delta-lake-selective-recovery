@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "fault_fare_calc",
+  "seconds": 35.381757672992535,
+  "data": {
+    "table": "fare_calc",
+    "version": 1
+  }
+}

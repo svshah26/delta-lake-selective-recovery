@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "clean_report",
+  "seconds": 35.38099252000393,
+  "data": {
+    "table": "report",
+    "version": 0
+  }
+}

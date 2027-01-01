@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "clean_tip_calc",
+  "seconds": 34.38776209199568,
+  "data": {
+    "table": "tip_calc",
+    "version": 0
+  }
+}

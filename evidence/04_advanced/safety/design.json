@@ -1,0 +1,48 @@
+{
+  "profile": "standard",
+  "stage": "safety",
+  "jobs": [
+    [
+      "late_valid_updates",
+      1000,
+      10,
+      1,
+      "reference",
+      100
+    ],
+    [
+      "missing_lineage",
+      1000,
+      10,
+      1,
+      "reference",
+      100
+    ],
+    [
+      "same_cell",
+      1000,
+      10,
+      1,
+      "reference",
+      100
+    ],
+    [
+      "interleaved_writer",
+      1000,
+      10,
+      1,
+      "reference",
+      100
+    ],
+    [
+      "validation_failure",
+      1000,
+      10,
+      1,
+      "reference",
+      100
+    ]
+  ],
+  "timings": "Inclusive stages overlap; do not sum. Recovery wall clock excludes setup and final oracle.",
+  "scope": "local Spark, synthetic tables; interleaving is deterministic, not simultaneous load; no global atomicity."
+}

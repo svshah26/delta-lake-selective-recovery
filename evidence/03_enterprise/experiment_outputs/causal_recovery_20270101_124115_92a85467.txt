@@ -1,0 +1,30 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 92a85467-6938-4298-af76-1ce8afcf584e
+Final Status        : ABSTAIN
+Database            : None
+Confirmed Root      : None
+Root Table / Version: None / None
+Dry Run             : None
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : None
+Operator Approved   : None
+Executed Events     : []
+Preserved Events    : []
+Validation Failures : []
+Error               : ABSTAIN: Atomic multi-table mode is not implemented
+Timings (seconds)   : {}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

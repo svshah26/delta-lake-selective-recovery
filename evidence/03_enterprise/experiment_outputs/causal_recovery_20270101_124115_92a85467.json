@@ -1,0 +1,5 @@
+{
+  "status": "ABSTAIN",
+  "run_id": "92a85467-6938-4298-af76-1ce8afcf584e",
+  "error": "ABSTAIN: Atomic multi-table mode is not implemented"
+}

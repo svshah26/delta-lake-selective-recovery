@@ -1,0 +1,94 @@
+{
+  "timestamp_utc": "2027-01-01T15:26:41.037577+00:00",
+  "experiment": "phase2_1_real_bounded_cdf",
+  "checks": {
+    "threshold_exceeded_abstains": true,
+    "exact_threshold_allowed": true,
+    "exact_cell_changes_discovered": true,
+    "duplicate_keys_abstain": true,
+    "null_keys_abstain": true,
+    "composite_keys_supported": true,
+    "discovery_did_not_mutate_tables": true
+  },
+  "evidence": {
+    "threshold_abstention_reason": "ABSTAIN: CDF safety threshold exceeded: more than 4 CDF rows",
+    "expected_cell_changes": [
+      [
+        "O001",
+        10,
+        20
+      ],
+      [
+        "O002",
+        20,
+        30
+      ],
+      [
+        "O003",
+        30,
+        40
+      ]
+    ],
+    "actual_cell_changes": [
+      [
+        "O001",
+        10,
+        20
+      ],
+      [
+        "O002",
+        20,
+        30
+      ],
+      [
+        "O003",
+        30,
+        40
+      ]
+    ],
+    "duplicate_abstention_reason": "ABSTAIN: Duplicate CDF preimage for key ('O001',)",
+    "null_abstention_reason": "ABSTAIN: NULL recovery key detected",
+    "composite_cell_changes": [
+      [
+        [
+          "O001",
+          "L001"
+        ],
+        10,
+        20
+      ],
+      [
+        [
+          "O001",
+          "L002"
+        ],
+        20,
+        30
+      ]
+    ],
+    "table_versions": {
+      "threshold_orders": {
+        "before": 1,
+        "after": 1,
+        "unchanged": true
+      },
+      "duplicate_orders": {
+        "before": 1,
+        "after": 1,
+        "unchanged": true
+      },
+      "null_orders": {
+        "before": 1,
+        "after": 1,
+        "unchanged": true
+      },
+      "composite_orders": {
+        "before": 1,
+        "after": 1,
+        "unchanged": true
+      }
+    }
+  },
+  "result": "PASS",
+  "spark_version": "4.1.1"
+}

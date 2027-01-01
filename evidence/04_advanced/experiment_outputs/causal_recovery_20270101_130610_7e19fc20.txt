@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 7e19fc20-17b5-4c5b-b014-c247a6c648e8
+Final Status        : PASS
+Database            : advanced_cc789f1d655c
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault_score
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    order_totals         RECOMPUTE    rule=rule_order_totals
+  reason: Causal descendant; trusted rule 'rule_order_totals' is available.
+DEP_2                    payment_totals       RECOMPUTE    rule=rule_payment_totals
+  reason: Causal descendant; trusted rule 'rule_payment_totals' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_1', 'DEP_2', 'DEP_3']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 7.20867807099421, 'DEP_1': 6.918255837998004, 'DEP_2': 7.145789128000615, 'DEP_3': 6.745644633003394, 'total': 28.90631112200208}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

@@ -1,0 +1,56 @@
+from typing import Callable, Dict
+
+class RuleRegistry:
+    """Trusted mapping from rule identifiers to application functions. Never eval metadata strings."""
+    def __init__(self):
+        self._rules: Dict[str, Callable] = {}
+        self._validators: Dict[str, Callable] = {}
+
+    def register(self, rule_id: str, fn: Callable) -> None:
+        if not rule_id or not callable(fn):
+            raise ValueError("Invalid recovery rule")
+
+        # A replaced rule must have its validator registered again.
+        self._validators.pop(rule_id, None)
+        self._rules[rule_id] = fn
+
+    def register_validator(
+        self,
+        rule_id: str,
+        validator: Callable,
+    ) -> None:
+        if rule_id not in self._rules:
+            raise KeyError(f"Unregistered rule: {rule_id}")
+
+        if not callable(validator):
+            raise ValueError("Validator must be callable")
+
+        if validator is self._rules[rule_id]:
+            raise ValueError(
+                "Validator must differ from recomputation function"
+            )
+
+        self._validators[rule_id] = validator
+
+    def contains_validator(self, rule_id: str) -> bool:
+        return rule_id in self._validators
+
+    def get_validator(self, rule_id: str) -> Callable:
+        if rule_id not in self._validators:
+            raise KeyError(
+                f"Missing independent validator: {rule_id}"
+            )
+
+        return self._validators[rule_id]
+
+    def contains(self, rule_id: str) -> bool:
+        """Return whether a trusted rule is registered without executing it."""
+        return rule_id in self._rules
+
+    def ids(self) -> tuple[str, ...]:
+        """Return registered trusted rule identifiers without exposing callables."""
+        return tuple(sorted(self._rules))
+
+    def get(self, rule_id: str) -> Callable:
+        if rule_id not in self._rules: raise KeyError(f"Unregistered recovery rule: {rule_id}")
+        return self._rules[rule_id]

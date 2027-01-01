@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 5c12f42c-6b77-4fb1-80f8-a6589a0c0874
+Final Status        : PASS
+Database            : bench_f101f387b99c
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    orders               RECOMPUTE    rule=rule_orders
+  reason: Causal descendant; trusted rule 'rule_orders' is available.
+DEP_2                    payments             RECOMPUTE    rule=rule_payments
+  reason: Causal descendant; trusted rule 'rule_payments' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : True
+Executed Events     : ['ROOT', 'DEP_1', 'DEP_2', 'DEP_3']
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {'ROOT': 13.281430219998583, 'DEP_1': 7.164622130992939, 'DEP_2': 7.722695857999497, 'DEP_3': 7.817277812995599, 'total': 36.590081145986915}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

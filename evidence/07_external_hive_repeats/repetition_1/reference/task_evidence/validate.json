@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "task": "validate",
+  "seconds": 47.68263591399591,
+  "data": {
+    "status": "PASS",
+    "checks": {
+      "full_independent_oracle": true,
+      "versions_unchanged_during_validation": true,
+      "all_faulty_rows_corrected": true,
+      "six_recovery_commits": true
+    },
+    "oracle": {
+      "trips": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "fare_calc": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "tip_calc": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "reconciliation": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "quality": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      },
+      "report": {
+        "missing": 0,
+        "unexpected": 0,
+        "match": true
+      }
+    },
+    "rows_per_table": 100001,
+    "total_rows": 600006,
+    "variant": "reference",
+    "faults": 100,
+    "recovery_seconds": 62.115882935002446,
+    "snapshot_calls": 15,
+    "snapshot_seconds": 25.50416218000464,
+    "catalog_evidence": {
+      "postgresql_metastore_configuration_verified": true,
+      "catalog": "hive",
+      "metastore_backend": "PostgreSQL",
+      "metastore_host": "[redacted-private-ip]",
+      "metastore_database": "[redacted-metastore-database]",
+      "namespace": "delta_research_20270101_204942_317586",
+      "namespace_existed_before_task": true,
+      "warehouse_location": "file:///home/researcher/delta_research_external_deployment/runs/20270101T204942Z_external_317586/reference/warehouse/delta_research_20270101_204942_317586",
+      "spark_version": "4.1.1",
+      "master": "local[4]"
+    }
+  }
+}

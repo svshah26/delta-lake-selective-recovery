@@ -1,0 +1,5 @@
+{
+  "status": "ABSTAIN",
+  "run_id": "b316ca5e-80aa-44ba-ab33-ca8380484ec2",
+  "error": "ABSTAIN: Exclusive writer isolation is not declared"
+}

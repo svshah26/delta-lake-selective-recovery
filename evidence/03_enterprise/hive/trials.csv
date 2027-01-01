@@ -1,0 +1,6 @@
+catalog,members,total_rows,fault_rows,fault_fraction,trial,seed,execution_order,method,recovery_seconds,framework_status,incorrect_rows,legitimate_update_preserved,oracle_match,cardinality_ok,expected_outcome,setup_seconds,validation_seconds,recovery_plus_validation_seconds,recovery_commits,static_inputs_unchanged,expected_commit_footprint,planned_scope_exact
+hive,10000,110000,10,0.001,1,30360473,1,keyed_repair,14.599881903995993,COMPLETED,0,True,True,True,True,96.42218638499617,6.247443492000457,20.84732539599645,4,True,True,True
+hive,10000,110000,10,0.001,1,30360473,2,selective,32.77261465000629,PASS,0,True,True,True,True,35.01629336699261,5.642898434001836,38.415513084008126,4,True,True,True
+hive,10000,110000,10,0.001,1,30360473,3,native_restore_replay,32.26105695600563,COMPLETED,0,True,True,True,True,31.8590832970076,8.521171805987251,40.78222876199288,5,True,True,True
+hive,10000,110000,10,0.001,1,30360473,4,full_rebuild,10.100655034999363,COMPLETED,0,True,True,True,True,33.32618610000645,5.6902710599970305,15.790926094996394,4,True,True,True
+hive,10000,110000,10,0.001,1,30360473,5,native_restore,25.795774072001223,COMPLETED,1,False,False,True,True,32.21097893000115,9.495032031001756,35.29080610300298,4,True,True,True

@@ -1,0 +1,7 @@
+{
+  "database": "delta_recovery_research",
+  "master": "local[*]",
+  "entity_identity": "table-qualified-primary-key",
+  "decisions": ["EXCLUDE", "SAFE_REPLAY", "RECOMPUTE", "ABSTAIN"],
+  "notes": "Delta commit versions are per-table, not a global multi-table clock. Use explicit event identity/order for cross-table recovery."
+}

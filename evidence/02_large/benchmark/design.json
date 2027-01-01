@@ -1,0 +1,19 @@
+{
+  "sizes": "10000000",
+  "trials": 3,
+  "fault_rows": 10,
+  "seed": 20270101,
+  "min_free_gib": 25,
+  "out": "benchmark",
+  "spark_version": "4.1.1",
+  "master": "local[4]",
+  "timestamp_utc": "2027-01-01T15:28:13.535994+00:00",
+  "rows_per_table": [
+    10000000
+  ],
+  "table_count": 4,
+  "warm_session": true,
+  "method_order": "seeded randomized within each trial",
+  "timing": "recovery only; setup and full oracle separate",
+  "baseline_note": "native restore loses legitimate update; full rebuild has clean synthetic input and prior legitimate update"
+}

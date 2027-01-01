@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "task": "clean_report",
+  "seconds": 31.044367961992975,
+  "data": {
+    "table": "report",
+    "version": 0,
+    "catalog_evidence": {
+      "postgresql_metastore_configuration_verified": true,
+      "catalog": "hive",
+      "metastore_backend": "PostgreSQL",
+      "metastore_host": "[redacted-private-ip]",
+      "metastore_database": "[redacted-metastore-database]",
+      "namespace": "delta_research_20270101_200141_303702",
+      "namespace_existed_before_task": true,
+      "warehouse_location": "file:///home/researcher/delta_research_external_deployment/runs/20270101T200141Z_external_303702/reference/warehouse/delta_research_20270101_200141_303702",
+      "spark_version": "4.1.1",
+      "master": "local[4]"
+    }
+  }
+}

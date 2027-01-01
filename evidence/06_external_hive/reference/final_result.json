@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "checks": {
+    "full_independent_oracle": true,
+    "versions_unchanged_during_validation": true,
+    "all_faulty_rows_corrected": true,
+    "six_recovery_commits": true
+  },
+  "oracle": {
+    "trips": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    },
+    "fare_calc": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    },
+    "tip_calc": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    },
+    "reconciliation": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    },
+    "quality": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    },
+    "report": {
+      "missing": 0,
+      "unexpected": 0,
+      "match": true
+    }
+  },
+  "rows_per_table": 100001,
+  "total_rows": 600006,
+  "variant": "reference",
+  "faults": 100,
+  "recovery_seconds": 66.75347408199741,
+  "snapshot_calls": 15,
+  "snapshot_seconds": 29.03774345900456
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "task": "fault_reconciliation",
+  "seconds": 36.93496077701275,
+  "data": {
+    "table": "reconciliation",
+    "version": 1
+  }
+}

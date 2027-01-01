@@ -1,0 +1,58 @@
+UTC start: 2027-01-01T15:23:05+00:00
+Profile: large
+Python: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/bin/python
+Spark home: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/lib/python3.12/site-packages/pyspark
+Python 3.12.3
+Name: pyspark
+Version: 4.1.1
+Summary: Apache Spark Python API
+Home-page: https://github.com/apache/spark/tree/master/python
+Author: Spark Developers
+Author-email: dev@spark.apache.org
+License: Apache-2.0
+Location: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/lib/python3.12/site-packages
+Requires: py4j
+Required-by: delta_spark
+---
+Name: delta_spark
+Version: 4.3.1
+Summary: Python APIs for using Delta Lake with Apache Spark
+Home-page: https://github.com/delta-io/delta/
+Author: The Delta Lake Project Authors
+Author-email: delta-users@googlegroups.com
+License: Apache-2.0
+Location: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/lib/python3.12/site-packages
+Requires: importlib_metadata, pyspark
+Required-by: 
+---
+Name: pytest
+Version: 9.1.1
+Summary: pytest: simple powerful testing with Python
+Home-page: https://docs.pytest.org/en/latest/
+Author: Brianna Laugher, Bruno Oliveira, Floris Bruynooghe, Freya Bruhin, Holger Krekel, Others (See AUTHORS), Ronny Pfannschmidt
+Author-email: 
+License-Expression: MIT
+Location: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/lib/python3.12/site-packages
+Requires: iniconfig, packaging, pluggy, pygments
+Required-by: 
+---
+Name: PyYAML
+Version: 6.0.3
+Summary: YAML parser and emitter for Python
+Home-page: https://pyyaml.org/
+Author: Kirill Simonov
+Author-email: xi@resolvent.net
+License: MIT
+Location: /home/researcher/PycharmProjects/delta-selective-recovery/.venv/lib/python3.12/site-packages
+Requires: 
+Required-by: 
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+               total        used        free      shared  buff/cache   available
+Mem:            39Gi       3.0Gi        31Gi        11Mi       5.1Gi        36Gi
+Swap:          8.0Gi          0B       8.0Gi
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/sda2      ext4  343G  118G  210G  36% /
+CPU(s):                                  24
+Model name:                              Intel(R) Xeon(R) CPU           X5690  @ 3.47GHz

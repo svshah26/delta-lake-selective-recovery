@@ -1,0 +1,6 @@
+scenario,members,faults,trial,variant,status,elapsed_seconds,passed,error
+late_valid_updates,1000,10,1,reference,PASS,31.19876940100221,True,
+missing_lineage,1000,10,1,reference,ABSTAIN,3.3910315410030307,True,
+same_cell,1000,10,1,reference,ABSTAIN,5.117214098005206,True,
+interleaved_writer,1000,10,1,reference,ABSTAIN,8.52055989598739,True,
+validation_failure,1000,10,1,reference,PARTIAL_OR_UNKNOWN,22.024467032999382,True,

@@ -1,0 +1,42 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 0ca73a80-b70a-44b9-aa6e-ce777f738123
+Final Status        : ABSTAIN
+Database            : advanced_b0160346d058
+Confirmed Root      : ROOT
+Root Table / Version: members / 1
+Dry Run             : False
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT                     members              EXCLUDE      rule=fault_score
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_1                    order_totals         RECOMPUTE    rule=rule_order_totals
+  reason: Causal descendant; trusted rule 'rule_order_totals' is available.
+DEP_2                    payment_totals       RECOMPUTE    rule=rule_payment_totals
+  reason: Causal descendant; trusted rule 'rule_payment_totals' is available.
+DEP_3                    summary              RECOMPUTE    rule=rule_summary
+  reason: Causal descendant; trusted rule 'rule_summary' is available.
+OVERLAP                  members              RECOMPUTE    rule=overlap
+  reason: Rule 'overlap' is not registered/trusted.
+OVERLAP2                 members              RECOMPUTE    rule=overlap
+  reason: Rule 'overlap' is not registered/trusted.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : False
+Operator Approved   : False
+Executed Events     : []
+Preserved Events    : []
+Validation Failures : []
+Error               : OVERLAP: causal action is not executable: Rule 'overlap' is not registered/trusted.; OVERLAP2: causal action is not executable: Rule 'overlap' is not registered/trusted.; Missing or invalid validator for overlap: 'Missing independent validator: overlap'; Missing or invalid validator for overlap: 'Missing independent validator: overlap'; Later same-cell conflict on 1 cells
+Timings (seconds)   : {}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

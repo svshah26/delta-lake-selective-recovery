@@ -1,0 +1,38 @@
+============================================================================================
+DELTA CAUSAL SELECTIVE RECOVERY — EVIDENCE REPORT
+============================================================================================
+Run ID              : 1c00683e-cd88-45f9-91d6-00e4e23ca183
+Final Status        : PREVIEW
+Database            : phase16_b5f8193705de
+Confirmed Root      : ROOT_001
+Root Table / Version: members / 1
+Dry Run             : True
+
+CAUSAL ACTION PLAN
+--------------------------------------------------------------------------------------------
+ROOT_001                 members              EXCLUDE      rule=faulty_member_update
+  reason: Confirmed root: exclude faulty effect; root restoration uses CDF evidence.
+DEP_001                  orders               RECOMPUTE    rule=order_rule
+  reason: Causal descendant; trusted rule 'order_rule' is available.
+DEP_002                  payments             RECOMPUTE    rule=payment_rule
+  reason: Causal descendant; trusted rule 'payment_rule' is available.
+DEP_003                  summary              RECOMPUTE    rule=summary_rule
+  reason: Causal descendant; trusted rule 'summary_rule' is available.
+
+EXECUTION
+--------------------------------------------------------------------------------------------
+Execution Ready     : True
+Operator Approved   : False
+Executed Events     : []
+Preserved Events    : []
+Validation Failures : []
+Error               : None
+Timings (seconds)   : {}
+
+SAFETY NOTE
+--------------------------------------------------------------------------------------------
+Timestamp proximity discovers candidates; operator confirmation establishes the root.
+Recovery commits remain auditable and are tagged actor=recovery.
+RECOMPUTE executes only trusted RuleRegistry callables.
+Multi-table writes are fail-fast but are not globally atomic across Delta tables.
+============================================================================================

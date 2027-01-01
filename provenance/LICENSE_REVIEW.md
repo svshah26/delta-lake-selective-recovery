@@ -1,0 +1,3 @@
+# Release candidate 0.1-rc2
+
+The author approved the Apache License 2.0 for the original research software on January 1, 2027. The full license text is included at the repository root. Third-party software and data remain subject to their own terms. No third-party software binaries or raw NYC TLC data are included. The source snapshots and measured numerical evidence are unchanged from the preceding review candidate. README and provisional citation metadata were updated, and the distribution checksum list was regenerated. No GitHub repository or Zenodo DOI has been created as part of this packaging step.

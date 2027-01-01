@@ -1,0 +1,21 @@
+{
+  "sizes": "100000,1000000",
+  "faults": "10,100,500",
+  "trials": 3,
+  "seed": 20270102,
+  "min_free_gib": 25,
+  "catalog": "in-memory",
+  "check_isolation": false,
+  "out": "enterprise",
+  "timestamp_utc": "2027-01-01T15:57:32.070193+00:00",
+  "master": "local[4]",
+  "spark_version": "4.1.1",
+  "actual_catalog": "in-memory",
+  "table_count": 6,
+  "order_fanout": 4,
+  "payment_fanout": 3,
+  "timing": "Recovery wall time excludes setup, shared final oracle and commit-metrics inspection; framework includes internal safety work.",
+  "order": "Seeded permutation per trial; one fresh synthetic namespace per method.",
+  "baseline_information": "Restore+replay knows legitimate event; full rebuild has clean member seed and legitimate event; keyed repair additionally knows fault keys; selective uses CDF and supplied incident metadata.",
+  "scope": "Local Spark only; Hive is a separate catalog setting, not a distributed platform."
+}
