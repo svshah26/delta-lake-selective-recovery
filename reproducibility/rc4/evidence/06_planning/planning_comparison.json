@@ -1,0 +1,92 @@
+[
+  {
+    "affected_entities": 100,
+    "overlap": false,
+    "rc3_median_ms": 0.00230100704357028,
+    "rc4_median_ms": 0.03150099655613303,
+    "additional_ms": 0.029199989512562752,
+    "rc3_ready": true,
+    "rc4_ready": true
+  },
+  {
+    "affected_entities": 100,
+    "overlap": true,
+    "rc3_median_ms": 0.0024000037228688598,
+    "rc4_median_ms": 0.07500300125684589,
+    "additional_ms": 0.07260299753397703,
+    "rc3_ready": true,
+    "rc4_ready": false
+  },
+  {
+    "affected_entities": 1000,
+    "overlap": false,
+    "rc3_median_ms": 0.005699999746866524,
+    "rc4_median_ms": 0.2216099965153262,
+    "additional_ms": 0.21590999676845968,
+    "rc3_ready": true,
+    "rc4_ready": true
+  },
+  {
+    "affected_entities": 1000,
+    "overlap": true,
+    "rc3_median_ms": 0.0022000021999701858,
+    "rc4_median_ms": 0.26511200121603906,
+    "additional_ms": 0.2629119990160689,
+    "rc3_ready": true,
+    "rc4_ready": false
+  },
+  {
+    "affected_entities": 10000,
+    "overlap": false,
+    "rc3_median_ms": 0.0023000029614195228,
+    "rc4_median_ms": 3.3338520006509498,
+    "additional_ms": 3.3315519976895303,
+    "rc3_ready": true,
+    "rc4_ready": true
+  },
+  {
+    "affected_entities": 10000,
+    "overlap": true,
+    "rc3_median_ms": 0.0020999868866056204,
+    "rc4_median_ms": 3.226746994187124,
+    "additional_ms": 3.2246470073005185,
+    "rc3_ready": true,
+    "rc4_ready": false
+  },
+  {
+    "affected_entities": 100000,
+    "overlap": false,
+    "rc3_median_ms": 0.0024000037228688598,
+    "rc4_median_ms": 90.4894279956352,
+    "additional_ms": 90.48702799191233,
+    "rc3_ready": true,
+    "rc4_ready": true
+  },
+  {
+    "affected_entities": 100000,
+    "overlap": true,
+    "rc3_median_ms": 0.0021009909687563777,
+    "rc4_median_ms": 87.47918999870308,
+    "additional_ms": 87.47708900773432,
+    "rc3_ready": true,
+    "rc4_ready": false
+  },
+  {
+    "affected_entities": 1000000,
+    "overlap": false,
+    "rc3_median_ms": 0.0022999884095042944,
+    "rc4_median_ms": 1758.8852280023275,
+    "additional_ms": 1758.882928013918,
+    "rc3_ready": true,
+    "rc4_ready": true
+  },
+  {
+    "affected_entities": 1000000,
+    "overlap": true,
+    "rc3_median_ms": 0.0023000029614195228,
+    "rc4_median_ms": 1567.8649059991585,
+    "additional_ms": 1567.862605996197,
+    "rc3_ready": true,
+    "rc4_ready": false
+  }
+]

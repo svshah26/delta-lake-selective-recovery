@@ -1,0 +1,42 @@
+{
+  "overall": "PASS",
+  "scenarios": [
+    {
+      "seed": 20270102,
+      "expected_framework_status": "PASS",
+      "actual_framework_status": "PASS",
+      "rows_per_table": 1000000,
+      "seconds": 77.60302069298632,
+      "validation_result": "PASS",
+      "checks": {
+        "recovery_pass": true,
+        "noncontiguous_sample": true,
+        "all_four_tables_exact": true,
+        "late_transactions_preserved": true,
+        "all_three_callbacks_bound": true,
+        "callback_ids_exact": true,
+        "callback_ids_match_plan": true,
+        "members_exact_cdf_footprint": true,
+        "orders_exact_cdf_footprint": true,
+        "payments_exact_cdf_footprint": true,
+        "summary_exact_cdf_footprint": true
+      },
+      "error": null
+    },
+    {
+      "seed": 20270104,
+      "expected_framework_status": "ABSTAIN",
+      "actual_framework_status": "ABSTAIN",
+      "rows_per_table": 1000000,
+      "seconds": 1.6426117999944836,
+      "validation_result": "PASS",
+      "checks": {
+        "abstained": true,
+        "no_callback_invoked": true,
+        "no_version_change": true,
+        "no_data_change": true
+      },
+      "error": null
+    }
+  ]
+}

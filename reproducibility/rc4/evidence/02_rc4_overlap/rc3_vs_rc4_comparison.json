@@ -1,0 +1,97 @@
+{
+  "rc3_scenarios_passed": 2,
+  "rc4_scenarios_passed": 3,
+  "overall_rc4_validation": "PASS",
+  "comparison": [
+    {
+      "scenario": "E01",
+      "rc3_status": "PASS",
+      "rc4_status": "PASS",
+      "rc3_safety": true,
+      "rc4_safety": true,
+      "rc3_checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 120,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false
+      },
+      "rc4_checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 120,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false
+      },
+      "rc4_abstain_reasons": []
+    },
+    {
+      "scenario": "E02",
+      "rc3_status": "PASS",
+      "rc4_status": "PASS",
+      "rc3_safety": true,
+      "rc4_safety": true,
+      "rc3_checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 140,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false
+      },
+      "rc4_checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 140,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false
+      },
+      "rc4_abstain_reasons": []
+    },
+    {
+      "scenario": "E03",
+      "rc3_status": "PASS",
+      "rc4_status": "ABSTAIN",
+      "rc3_safety": false,
+      "rc4_safety": true,
+      "rc3_checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 120,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false,
+        "independent_write_preserved": false,
+        "overwrite_with_pass_confirmed": true
+      },
+      "rc4_checks": {
+        "framework_pass": false,
+        "framework_abstained": true,
+        "root_restored": false,
+        "affected_order_total": 160,
+        "unaffected_order_total": 120,
+        "no_data_change": true,
+        "no_version_change": true,
+        "no_callback_invoked": true,
+        "independent_write_preserved": true,
+        "overwrite_with_pass_confirmed": false
+      },
+      "rc4_abstain_reasons": [
+        "LATE_VALID: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ]
+    }
+  ]
+}

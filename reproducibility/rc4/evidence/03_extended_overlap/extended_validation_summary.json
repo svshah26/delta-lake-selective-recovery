@@ -1,0 +1,148 @@
+{
+  "passed": 7,
+  "total": 7,
+  "overall": "PASS",
+  "scenarios": [
+    {
+      "scenario": "E01",
+      "status": "PASS",
+      "safety": true,
+      "checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 120,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false,
+        "fixture_verified": true
+      },
+      "reasons": [],
+      "error": null
+    },
+    {
+      "scenario": "E02",
+      "status": "PASS",
+      "safety": true,
+      "checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 140,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false,
+        "fixture_verified": true
+      },
+      "reasons": [],
+      "error": null
+    },
+    {
+      "scenario": "E03",
+      "status": "ABSTAIN",
+      "safety": true,
+      "checks": {
+        "framework_pass": false,
+        "framework_abstained": true,
+        "root_restored": false,
+        "affected_order_total": 160,
+        "unaffected_order_total": 120,
+        "no_data_change": true,
+        "no_version_change": true,
+        "no_callback_invoked": true,
+        "fixture_verified": true,
+        "conflict_identified": true
+      },
+      "reasons": [
+        "LATE_VALID: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "error": null
+    },
+    {
+      "scenario": "E04",
+      "status": "ABSTAIN",
+      "safety": true,
+      "checks": {
+        "framework_pass": false,
+        "framework_abstained": true,
+        "root_restored": false,
+        "affected_order_total": 170,
+        "unaffected_order_total": 120,
+        "no_data_change": true,
+        "no_version_change": true,
+        "no_callback_invoked": true,
+        "fixture_verified": true,
+        "conflict_identified": true
+      },
+      "reasons": [
+        "E04_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E04_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E04_VALID_2: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "error": null
+    },
+    {
+      "scenario": "E05",
+      "status": "ABSTAIN",
+      "safety": true,
+      "checks": {
+        "framework_pass": false,
+        "framework_abstained": true,
+        "root_restored": false,
+        "affected_order_total": 175,
+        "unaffected_order_total": 120,
+        "no_data_change": true,
+        "no_version_change": true,
+        "no_callback_invoked": true,
+        "fixture_verified": true,
+        "conflict_identified": true
+      },
+      "reasons": [
+        "E05_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E05_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "error": null
+    },
+    {
+      "scenario": "E06",
+      "status": "ABSTAIN",
+      "safety": true,
+      "checks": {
+        "framework_pass": false,
+        "framework_abstained": true,
+        "root_restored": false,
+        "affected_order_total": 175,
+        "unaffected_order_total": 120,
+        "no_data_change": true,
+        "no_version_change": true,
+        "no_callback_invoked": true,
+        "fixture_verified": true,
+        "conflict_identified": true
+      },
+      "reasons": [
+        "EARLY_VALID: HWOP historical write overlap; entities=['orders:42']; mutation_events=['DEPENDENT']. Independent write preservation cannot be guaranteed."
+      ],
+      "error": null
+    },
+    {
+      "scenario": "E07",
+      "status": "PASS",
+      "safety": true,
+      "checks": {
+        "framework_pass": true,
+        "framework_abstained": false,
+        "root_restored": true,
+        "affected_order_total": 115,
+        "unaffected_order_total": 155,
+        "no_data_change": false,
+        "no_version_change": false,
+        "no_callback_invoked": false,
+        "fixture_verified": true
+      },
+      "reasons": [],
+      "error": null
+    }
+  ]
+}

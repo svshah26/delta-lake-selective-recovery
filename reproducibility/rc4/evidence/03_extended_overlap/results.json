@@ -1,0 +1,1093 @@
+[
+  {
+    "scenario": "E01",
+    "database": "overlap_c922a7d989f6",
+    "framework_status": "PASS",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": true,
+      "framework_abstained": false,
+      "root_restored": true,
+      "affected_order_total": 115,
+      "unaffected_order_total": 120,
+      "no_data_change": false,
+      "no_version_change": false,
+      "no_callback_invoked": false,
+      "fixture_verified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 15
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 115
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 1
+    },
+    "versions_after": {
+      "members": 2,
+      "orders": 2
+    },
+    "callback_audit": [
+      {
+        "event_id": "DEPENDENT",
+        "keys": [
+          42
+        ]
+      }
+    ],
+    "recovery_result": {
+      "run_id": "d6c82a9b-f04d-445d-a3c6-616b5413bf71",
+      "database": "overlap_c922a7d989f6",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 1
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEPENDENT"
+      ],
+      "preserved_events": [],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 6.010890780991758,
+        "DEPENDENT": 6.486645083001349,
+        "total": 12.861533638002584
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_200042_d6c82a9b.txt"
+    }
+  },
+  {
+    "scenario": "E02",
+    "database": "overlap_110f129b2b96",
+    "framework_status": "PASS",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": true,
+      "framework_abstained": false,
+      "root_restored": true,
+      "affected_order_total": 115,
+      "unaffected_order_total": 140,
+      "no_data_change": false,
+      "no_version_change": false,
+      "no_callback_invoked": false,
+      "fixture_verified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 140
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 15
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 115
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 140
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 2
+    },
+    "versions_after": {
+      "members": 2,
+      "orders": 3
+    },
+    "callback_audit": [
+      {
+        "event_id": "DEPENDENT",
+        "keys": [
+          42
+        ]
+      }
+    ],
+    "recovery_result": {
+      "run_id": "c98b981a-e18c-4ec9-958c-13b2eb4bc0c4",
+      "database": "overlap_110f129b2b96",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 2
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEPENDENT"
+      ],
+      "preserved_events": [],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 4.950193078999291,
+        "DEPENDENT": 5.846131884987699,
+        "total": 11.143598684997414
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_200109_c98b981a.txt"
+    }
+  },
+  {
+    "scenario": "E03",
+    "database": "overlap_d78153e75af7",
+    "framework_status": "ABSTAIN",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": false,
+      "framework_abstained": true,
+      "root_restored": false,
+      "affected_order_total": 160,
+      "unaffected_order_total": 120,
+      "no_data_change": true,
+      "no_version_change": true,
+      "no_callback_invoked": true,
+      "fixture_verified": true,
+      "conflict_identified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 160
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 160
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 2
+    },
+    "versions_after": {
+      "members": 1,
+      "orders": 2
+    },
+    "callback_audit": [],
+    "recovery_result": {
+      "run_id": "7323188a-ea12-4dee-a427-a9af3be4c099",
+      "database": "overlap_d78153e75af7",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "LATE_VALID",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": false,
+      "approved": false,
+      "abstain_reasons": [
+        "LATE_VALID: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 2
+      },
+      "status": "ABSTAIN",
+      "error": "LATE_VALID: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+      "report_path": "experiment_outputs/causal_recovery_20270101_200125_7323188a.txt"
+    }
+  },
+  {
+    "scenario": "E04",
+    "database": "overlap_63d764a075c9",
+    "framework_status": "ABSTAIN",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": false,
+      "framework_abstained": true,
+      "root_restored": false,
+      "affected_order_total": 170,
+      "unaffected_order_total": 120,
+      "no_data_change": true,
+      "no_version_change": true,
+      "no_callback_invoked": true,
+      "fixture_verified": true,
+      "conflict_identified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 170
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 170
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 4
+    },
+    "versions_after": {
+      "members": 1,
+      "orders": 4
+    },
+    "callback_audit": [],
+    "recovery_result": {
+      "run_id": "0b18b8d8-40b6-4b0e-b4f5-91d12b0be6e3",
+      "database": "overlap_63d764a075c9",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "E04_VALID_0",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "E04_VALID_1",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "E04_VALID_2",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": false,
+      "approved": false,
+      "abstain_reasons": [
+        "E04_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E04_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E04_VALID_2: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 4
+      },
+      "status": "ABSTAIN",
+      "error": "E04_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']; E04_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']; E04_VALID_2: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+      "report_path": "experiment_outputs/causal_recovery_20270101_200145_0b18b8d8.txt"
+    }
+  },
+  {
+    "scenario": "E05",
+    "database": "overlap_044fd830d46c",
+    "framework_status": "ABSTAIN",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": false,
+      "framework_abstained": true,
+      "root_restored": false,
+      "affected_order_total": 175,
+      "unaffected_order_total": 120,
+      "no_data_change": true,
+      "no_version_change": true,
+      "no_callback_invoked": true,
+      "fixture_verified": true,
+      "conflict_identified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 3
+    },
+    "versions_after": {
+      "members": 1,
+      "orders": 3
+    },
+    "callback_audit": [],
+    "recovery_result": {
+      "run_id": "e05980d4-1202-4919-8f8d-f0f0b41bd285",
+      "database": "overlap_044fd830d46c",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "E05_VALID_0",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "E05_VALID_1",
+          "table_name": "orders",
+          "decision": "ABSTAIN",
+          "rule_id": "manual_adjustment",
+          "executable": false,
+          "reason": "Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": false,
+      "approved": false,
+      "abstain_reasons": [
+        "E05_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+        "E05_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']"
+      ],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 3
+      },
+      "status": "ABSTAIN",
+      "error": "E05_VALID_0: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']; E05_VALID_1: causal action is not executable: Insufficient or conflicting causal evidence: ABSTAIN. write_set=['orders:42']",
+      "report_path": "experiment_outputs/causal_recovery_20270101_200202_e05980d4.txt"
+    }
+  },
+  {
+    "scenario": "E06",
+    "database": "overlap_cc233afce955",
+    "framework_status": "ABSTAIN",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": false,
+      "framework_abstained": true,
+      "root_restored": false,
+      "affected_order_total": 175,
+      "unaffected_order_total": 120,
+      "no_data_change": true,
+      "no_version_change": true,
+      "no_callback_invoked": true,
+      "fixture_verified": true,
+      "conflict_identified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 2
+    },
+    "versions_after": {
+      "members": 1,
+      "orders": 2
+    },
+    "callback_audit": [],
+    "recovery_result": {
+      "run_id": "c58bb1a3-0edb-4c8d-9cc6-45b79bfe473d",
+      "database": "overlap_cc233afce955",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "EARLY_VALID",
+          "table_name": "orders",
+          "decision": "SAFE_REPLAY",
+          "rule_id": "manual_adjustment",
+          "executable": true,
+          "reason": "Independent of known taint under available complete lineage.",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": false,
+      "approved": false,
+      "abstain_reasons": [
+        "EARLY_VALID: HWOP historical write overlap; entities=['orders:42']; mutation_events=['DEPENDENT']. Independent write preservation cannot be guaranteed."
+      ],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 2
+      },
+      "status": "ABSTAIN",
+      "error": "EARLY_VALID: HWOP historical write overlap; entities=['orders:42']; mutation_events=['DEPENDENT']. Independent write preservation cannot be guaranteed.",
+      "report_path": "experiment_outputs/causal_recovery_20270101_200217_c58bb1a3.txt"
+    }
+  },
+  {
+    "scenario": "E07",
+    "database": "overlap_93b5ec07a721",
+    "framework_status": "PASS",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": true,
+      "framework_abstained": false,
+      "root_restored": true,
+      "affected_order_total": 115,
+      "unaffected_order_total": 155,
+      "no_data_change": false,
+      "no_version_change": false,
+      "no_callback_invoked": false,
+      "fixture_verified": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 155
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 15
+        },
+        {
+          "id": 10,
+          "fee": 20
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 115
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 155
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 1,
+      "orders": 4
+    },
+    "versions_after": {
+      "members": 2,
+      "orders": 5
+    },
+    "callback_audit": [
+      {
+        "event_id": "DEPENDENT",
+        "keys": [
+          42
+        ]
+      }
+    ],
+    "recovery_result": {
+      "run_id": "58c20298-1360-428b-a435-68de048e8029",
+      "database": "overlap_93b5ec07a721",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 1,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 1,
+        "orders": 4
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEPENDENT"
+      ],
+      "preserved_events": [],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 4.4335075650014915,
+        "DEPENDENT": 4.967877608010895,
+        "total": 9.682282810012111
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_200245_58c20298.txt"
+    }
+  }
+]

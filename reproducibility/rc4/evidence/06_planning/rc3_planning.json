@@ -1,0 +1,192 @@
+[
+  {
+    "release": "RC3",
+    "affected_entities": 100,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.00230100704357028,
+    "min_ms": 0.0022000021999701858,
+    "max_ms": 0.010199990356341004,
+    "samples_ms": [
+      0.010199990356341004,
+      0.003200009814463556,
+      0.0023000029614195228,
+      0.00230100704357028,
+      0.0022000021999701858
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 100,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0024000037228688598,
+    "min_ms": 0.0020000006770715117,
+    "max_ms": 0.004699992132373154,
+    "samples_ms": [
+      0.004699992132373154,
+      0.0024000037228688598,
+      0.0021009909687563777,
+      0.0020000006770715117,
+      0.0024000037228688598
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 1000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.005699999746866524,
+    "min_ms": 0.0022000021999701858,
+    "max_ms": 0.012299991794861853,
+    "samples_ms": [
+      0.012299991794861853,
+      0.0059010053519159555,
+      0.005699999746866524,
+      0.0026000052457675338,
+      0.0022000021999701858
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 1000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0022000021999701858,
+    "min_ms": 0.0021000014385208488,
+    "max_ms": 0.0047000066842883825,
+    "samples_ms": [
+      0.0047000066842883825,
+      0.00230100704357028,
+      0.0021000014385208488,
+      0.0022000021999701858,
+      0.0021000014385208488
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 10000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0023000029614195228,
+    "min_ms": 0.0021000014385208488,
+    "max_ms": 0.03440100408624858,
+    "samples_ms": [
+      0.03440100408624858,
+      0.0057010038290172815,
+      0.0023000029614195228,
+      0.0021999876480549574,
+      0.0021000014385208488
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 10000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0020999868866056204,
+    "min_ms": 0.0020000006770715117,
+    "max_ms": 0.004399989848025143,
+    "samples_ms": [
+      0.004399989848025143,
+      0.0025000044843181968,
+      0.0020999868866056204,
+      0.0020000006770715117,
+      0.0020000006770715117
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 100000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0024000037228688598,
+    "min_ms": 0.0021000014385208488,
+    "max_ms": 0.15390700718853623,
+    "samples_ms": [
+      0.15390700718853623,
+      0.0045000051613897085,
+      0.0024000037228688598,
+      0.002201006282120943,
+      0.0021000014385208488
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 100000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0021009909687563777,
+    "min_ms": 0.0020000006770715117,
+    "max_ms": 0.0046000059228390455,
+    "samples_ms": [
+      0.0046000059228390455,
+      0.0024000037228688598,
+      0.0021000014385208488,
+      0.0021009909687563777,
+      0.0020000006770715117
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 1000000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0022999884095042944,
+    "min_ms": 0.0020000006770715117,
+    "max_ms": 1.9596890051616356,
+    "samples_ms": [
+      1.9596890051616356,
+      0.013801007298752666,
+      0.0022999884095042944,
+      0.0021000014385208488,
+      0.0020000006770715117
+    ]
+  },
+  {
+    "release": "RC3",
+    "affected_entities": 1000000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.0023000029614195228,
+    "min_ms": 0.0020000006770715117,
+    "max_ms": 0.0050000089686363935,
+    "samples_ms": [
+      0.0050000089686363935,
+      0.0023000029614195228,
+      0.0026999914553016424,
+      0.002101005520671606,
+      0.0020000006770715117
+    ]
+  }
+]

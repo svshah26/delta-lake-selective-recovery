@@ -1,0 +1,352 @@
+[
+  {
+    "scenario": "C01",
+    "database": "overlap_067197487952",
+    "framework_status": "PASS",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": true,
+      "framework_abstained": false,
+      "root_restored": true,
+      "affected_order_total": 115,
+      "unaffected_order_total": 120,
+      "no_data_change": false,
+      "no_version_change": false,
+      "no_callback_invoked": false,
+      "legitimate_note_preserved": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75,
+          "note": "legitimate"
+        },
+        {
+          "id": 10,
+          "fee": 20,
+          "note": null
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175,
+          "note": null
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120,
+          "note": null
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 15,
+          "note": "legitimate"
+        },
+        {
+          "id": 10,
+          "fee": 20,
+          "note": null
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 115,
+          "note": null
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120,
+          "note": null
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 3,
+      "orders": 2
+    },
+    "versions_after": {
+      "members": 4,
+      "orders": 3
+    },
+    "callback_audit": [
+      {
+        "event_id": "DEPENDENT",
+        "keys": [
+          42
+        ]
+      }
+    ],
+    "recovery_result": {
+      "run_id": "73d6daa9-14e6-45a6-83b7-aba5db198c90",
+      "database": "overlap_067197487952",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 2,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "ROOT_NOTE",
+          "table_name": "members",
+          "decision": "SAFE_REPLAY",
+          "rule_id": "valid_note",
+          "executable": true,
+          "reason": "Independent of known taint under available complete lineage.",
+          "read_set": [],
+          "write_set": [
+            "members:9"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 3,
+        "orders": 2
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEPENDENT"
+      ],
+      "preserved_events": [
+        "ROOT_NOTE"
+      ],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 6.41848782201123,
+        "DEPENDENT": 6.237116591000813,
+        "ROOT_NOTE": 0.34656325400283094,
+        "total": 13.320058842989965
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_203908_73d6daa9.txt"
+    }
+  },
+  {
+    "scenario": "C02",
+    "database": "overlap_fefb412293cf",
+    "framework_status": "PASS",
+    "proposed_safety_policy_met": true,
+    "checks": {
+      "framework_pass": true,
+      "framework_abstained": false,
+      "root_restored": true,
+      "affected_order_total": 115,
+      "unaffected_order_total": 120,
+      "no_data_change": false,
+      "no_version_change": false,
+      "no_callback_invoked": false,
+      "legitimate_note_preserved": true
+    },
+    "before": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 75,
+          "note": null
+        },
+        {
+          "id": 10,
+          "fee": 20,
+          "note": null
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 175,
+          "note": "legitimate"
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120,
+          "note": null
+        }
+      ]
+    },
+    "after": {
+      "members": [
+        {
+          "id": 9,
+          "fee": 15,
+          "note": null
+        },
+        {
+          "id": 10,
+          "fee": 20,
+          "note": null
+        }
+      ],
+      "orders": [
+        {
+          "id": 42,
+          "member_id": 9,
+          "total": 115,
+          "note": "legitimate"
+        },
+        {
+          "id": 99,
+          "member_id": 10,
+          "total": 120,
+          "note": null
+        }
+      ]
+    },
+    "versions_before": {
+      "members": 2,
+      "orders": 3
+    },
+    "versions_after": {
+      "members": 3,
+      "orders": 4
+    },
+    "callback_audit": [
+      {
+        "event_id": "DEPENDENT",
+        "keys": [
+          42
+        ]
+      }
+    ],
+    "recovery_result": {
+      "run_id": "dbe5f33d-a021-459b-8f1f-88fd3e19302d",
+      "database": "overlap_fefb412293cf",
+      "root_event_id": "ROOT",
+      "root_table": "members",
+      "root_version": 2,
+      "dry_run": false,
+      "actions": [
+        {
+          "event_id": "ROOT",
+          "table_name": "members",
+          "decision": "EXCLUDE",
+          "rule_id": "faulty_deployment",
+          "executable": true,
+          "reason": "Confirmed root: exclude faulty effect; root restoration uses CDF evidence.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "members:9"
+          ]
+        },
+        {
+          "event_id": "DEPENDENT",
+          "table_name": "orders",
+          "decision": "RECOMPUTE",
+          "rule_id": "rule_orders",
+          "executable": true,
+          "reason": "Causal descendant; trusted rule 'rule_orders' is available.",
+          "read_set": [
+            "members:9"
+          ],
+          "write_set": [
+            "orders:42"
+          ]
+        },
+        {
+          "event_id": "ORDER_NOTE",
+          "table_name": "orders",
+          "decision": "SAFE_REPLAY",
+          "rule_id": "valid_note",
+          "executable": true,
+          "reason": "Independent of known taint under available complete lineage.",
+          "read_set": [],
+          "write_set": [
+            "orders:42"
+          ]
+        }
+      ],
+      "execution_ready": true,
+      "approved": true,
+      "abstain_reasons": [],
+      "deployment_capabilities": {
+        "spark_version": "4.1.1",
+        "master": "local[4]",
+        "catalog_implementation": "in-memory",
+        "declared_profile": {
+          "writer_isolation": "isolated_synthetic",
+          "atomic_multi_table": "not_verified"
+        },
+        "execution_mode": "sequential_validated_commits",
+        "atomic_multi_table_execution": false,
+        "writer_isolation_verified_by_framework": false
+      },
+      "initial_versions": {
+        "members": 2,
+        "orders": 3
+      },
+      "status": "PASS",
+      "executed_events": [
+        "ROOT",
+        "DEPENDENT"
+      ],
+      "preserved_events": [
+        "ORDER_NOTE"
+      ],
+      "validation_failures": [],
+      "error": null,
+      "timings_seconds": {
+        "ROOT": 4.934362561994931,
+        "DEPENDENT": 5.295593016009661,
+        "ORDER_NOTE": 0.3443688679981278,
+        "total": 10.857617090005078
+      },
+      "report_path": "experiment_outputs/causal_recovery_20270101_203936_dbe5f33d.txt"
+    }
+  }
+]

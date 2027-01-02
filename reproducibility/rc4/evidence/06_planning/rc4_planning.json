@@ -1,0 +1,192 @@
+[
+  {
+    "release": "RC4",
+    "affected_entities": 100,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.03150099655613303,
+    "min_ms": 0.030701994546689093,
+    "max_ms": 0.040301994886249304,
+    "samples_ms": [
+      0.040301994886249304,
+      0.0335020013153553,
+      0.03150099655613303,
+      0.031400995794683695,
+      0.030701994546689093
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 100,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": false,
+    "expected_ready": false,
+    "policy_match": true,
+    "median_ms": 0.07500300125684589,
+    "min_ms": 0.07390401151496917,
+    "max_ms": 0.09800400584936142,
+    "samples_ms": [
+      0.09800400584936142,
+      0.07850400288589299,
+      0.07500300125684589,
+      0.07390401151496917,
+      0.07500300125684589
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 1000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 0.2216099965153262,
+    "min_ms": 0.2207100042141974,
+    "max_ms": 0.23651099763810635,
+    "samples_ms": [
+      0.23651099763810635,
+      0.2207100042141974,
+      0.22150999575387686,
+      0.2355110045755282,
+      0.2216099965153262
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 1000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": false,
+    "expected_ready": false,
+    "policy_match": true,
+    "median_ms": 0.26511200121603906,
+    "min_ms": 0.2629119990160689,
+    "max_ms": 0.28061300690751523,
+    "samples_ms": [
+      0.27551200764719397,
+      0.28061300690751523,
+      0.26511200121603906,
+      0.2629119990160689,
+      0.2646119974087924
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 10000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 3.3338520006509498,
+    "min_ms": 3.270350003731437,
+    "max_ms": 15.159991002292372,
+    "samples_ms": [
+      3.270350003731437,
+      15.159991002292372,
+      6.057676990167238,
+      3.284249993157573,
+      3.3338520006509498
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 10000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": false,
+    "expected_ready": false,
+    "policy_match": true,
+    "median_ms": 3.226746994187124,
+    "min_ms": 2.9982370033394545,
+    "max_ms": 24.07289799884893,
+    "samples_ms": [
+      3.007637002156116,
+      2.9982370033394545,
+      3.226746994187124,
+      3.339752001920715,
+      24.07289799884893
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 100000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 90.4894279956352,
+    "min_ms": 84.5335560006788,
+    "max_ms": 120.97721900499891,
+    "samples_ms": [
+      120.97721900499891,
+      92.30031099286862,
+      90.4894279956352,
+      87.88920899678487,
+      84.5335560006788
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 100000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": false,
+    "expected_ready": false,
+    "policy_match": true,
+    "median_ms": 87.47918999870308,
+    "min_ms": 72.19959399662912,
+    "max_ms": 95.4541540122591,
+    "samples_ms": [
+      89.97090400953311,
+      83.01408699480817,
+      87.47918999870308,
+      95.4541540122591,
+      72.19959399662912
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 1000000,
+    "independent_entities": 100,
+    "overlap": false,
+    "ready": true,
+    "expected_ready": true,
+    "policy_match": true,
+    "median_ms": 1758.8852280023275,
+    "min_ms": 1545.7779050047975,
+    "max_ms": 1795.7408109941753,
+    "samples_ms": [
+      1711.281058989698,
+      1795.7408109941753,
+      1758.8852280023275,
+      1773.1108760053758,
+      1545.7779050047975
+    ]
+  },
+  {
+    "release": "RC4",
+    "affected_entities": 1000000,
+    "independent_entities": 100,
+    "overlap": true,
+    "ready": false,
+    "expected_ready": false,
+    "policy_match": true,
+    "median_ms": 1567.8649059991585,
+    "min_ms": 1481.7530809959862,
+    "max_ms": 1725.4193969856715,
+    "samples_ms": [
+      1725.4193969856715,
+      1679.7686130012153,
+      1481.7530809959862,
+      1556.3509820058243,
+      1567.8649059991585
+    ]
+  }
+]
