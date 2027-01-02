@@ -32,7 +32,11 @@ def build_causal_preview(spark, database, root, tables, registered_rule_ids=()):
         elif d.decision==Decision.SAFE_REPLAY:
             reason="Independent of known taint under available complete lineage."
         else:
-            ok=False; reason="Insufficient evidence: ABSTAIN."
+            ok=False
+            reason=(
+                "Insufficient or conflicting causal evidence: ABSTAIN. "
+                f"write_set={sorted(d.write_set)}"
+            )
         if not ok: abstain.append(f"{d.event_id}: {reason}")
         actions.append(CausalPlanItem(d.event_id or "<missing>", d.table_name, d.decision.value, d.rule_id, ok, reason, tuple(d.read_set), tuple(d.write_set)))
     return scope,actions,abstain

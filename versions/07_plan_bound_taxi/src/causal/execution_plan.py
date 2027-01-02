@@ -77,6 +77,40 @@ def build_execution_plan(
             f"{action.decision!r}; execution blocked."
         )
 
+    # Historical Write-Overlap Protection (HWOP).
+    # Index all planned mutation targets before checking independent
+    # writes. This makes the safety check order-independent.
+    mutation_owners: dict[str, set[str]] = {}
+
+    for action in actions:
+        if action.decision in ("EXCLUDE", "RECOMPUTE"):
+            for entity in action.write_set:
+                mutation_owners.setdefault(
+                    entity, set()
+                ).add(action.event_id)
+
+    for action in actions:
+        if action.decision != "SAFE_REPLAY":
+            continue
+
+        overlap = sorted(
+            set(action.write_set) & mutation_owners.keys()
+        )
+
+        if overlap:
+            conflicting_events = sorted({
+                owner
+                for entity in overlap
+                for owner in mutation_owners[entity]
+            })
+
+            reasons.append(
+                f"{action.event_id}: HWOP historical write overlap; "
+                f"entities={overlap}; "
+                f"mutation_events={conflicting_events}. "
+                "Independent write preservation cannot be guaranteed."
+            )
+
     return CausalExecutionPlan(
         actions=tuple(actions),
         ready=not reasons,

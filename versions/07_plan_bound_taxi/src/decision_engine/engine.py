@@ -51,4 +51,12 @@ class DecisionEngine:
             state.known_taint.update(event.write_set)
             return Decision.RECOMPUTE
 
+        # An independent write can still conflict with recovery
+        # when its target overlaps an already tainted entity.
+        # SAFE_REPLAY is a no-op during recovery, so preservation
+        # cannot be guaranteed for an overlapping write.
+        if event.write_set & state.known_taint:
+            state.uncertain.update(event.write_set)
+            return Decision.ABSTAIN
+
         return Decision.SAFE_REPLAY
